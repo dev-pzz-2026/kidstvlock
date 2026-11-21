@@ -55,11 +55,25 @@ public class WebConfigServer {
     }
     
     public synchronized void start() {
-        // 如果已有有效的 serverSocket（未关闭），静默复用，避免重复日志
+        // 如果已有有效的 serverSocket（未关闭），先通过 Socket 连接探测确认端口真实在监听
         if (serverSocket != null && !serverSocket.isClosed()) {
-            running = true;
-            actualPort = PORT;
-            return;
+            boolean trulyListening = false;
+            try (java.net.Socket probe = new java.net.Socket()) {
+                probe.connect(new java.net.InetSocketAddress("127.0.0.1", PORT), 500);
+                trulyListening = true;
+            } catch (Exception e) {
+                // 连不上，说明 serverSocket 引用残留但实际未监听
+                trulyListening = false;
+            }
+            if (trulyListening) {
+                running = true;
+                actualPort = PORT;
+                return;
+            }
+            // 探测失败，清理残留引用，继续下面重新绑定
+            Log.w(TAG, "serverSocket exists but port " + PORT + " not actually listening, clearing and rebinding");
+            try { serverSocket.close(); } catch (Exception e2) {}
+            serverSocket = null;
         }
         // 清理已关闭的 serverSocket，避免残留引用
         if (serverSocket != null && serverSocket.isClosed()) {
