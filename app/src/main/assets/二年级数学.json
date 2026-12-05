@@ -1,2118 +1,2532 @@
 {
-  "bank_id": "grade2_math",
-  "bank_name": "二年级数学",
-  "grade": 2,
-  "subject": "math",
-  "subject_name": "数学",
-  "version": 2,
-  "updated_at": "2026-11-02T08:00:00Z",
-  "total": 120,
-  "questions": [
-    {
-      "id": 2001,
-      "question": "36+27 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "63",
-        "64",
-        "62",
-        "73"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 36+27，结果为 63。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2002,
-      "question": "58-29 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "30",
-        "29",
-        "28",
-        "39"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 58-29，结果为 29。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2003,
-      "question": "45+38 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "84",
-        "82",
-        "83",
-        "93"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 45+38，结果为 83。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2004,
-      "question": "72-35 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "38",
-        "36",
-        "47",
-        "37"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 72-35，结果为 37。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2005,
-      "question": "29+46 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "75",
-        "76",
-        "74",
-        "85"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 29+46，结果为 75。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2006,
-      "question": "80-43 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "38",
-        "37",
-        "36",
-        "47"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 80-43，结果为 37。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2007,
-      "question": "54+27 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "82",
-        "80",
-        "81",
-        "91"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 54+27，结果为 81。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2008,
-      "question": "63-28 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "36",
-        "34",
-        "45",
-        "35"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 63-28，结果为 35。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2009,
-      "question": "3×4 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "12",
-        "13",
-        "11",
-        "22"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 3×4，结果为 12。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2010,
-      "question": "5×6 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "31",
-        "30",
-        "29",
-        "40"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 5×6，结果为 30。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2011,
-      "question": "7×8 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "57",
-        "55",
-        "56",
-        "66"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 7×8，结果为 56。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2012,
-      "question": "9×6 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "55",
-        "53",
-        "64",
-        "54"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 9×6，结果为 54。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2013,
-      "question": "4×7 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "28",
-        "29",
-        "27",
-        "38"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 4×7，结果为 28。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2014,
-      "question": "8×5 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "41",
-        "40",
-        "39",
-        "50"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 8×5，结果为 40。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2015,
-      "question": "6×9 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "55",
-        "53",
-        "54",
-        "64"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 6×9，结果为 54。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2016,
-      "question": "7×7 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "50",
-        "48",
-        "59",
-        "49"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 7×7，结果为 49。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2017,
-      "question": "12÷3 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "4",
-        "5",
-        "3",
-        "14"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 12÷3，结果为 4。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2018,
-      "question": "24÷4 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "7",
-        "6",
-        "5",
-        "16"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 24÷4，结果为 6。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2019,
-      "question": "35÷5 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "8",
-        "6",
-        "7",
-        "17"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 35÷5，结果为 7。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2020,
-      "question": "42÷6 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "8",
-        "6",
-        "17",
-        "7"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 42÷6，结果为 7。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2021,
-      "question": "56÷8 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "7",
-        "8",
-        "6",
-        "17"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 56÷8，结果为 7。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2022,
-      "question": "27÷9 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "4",
-        "3",
-        "2",
-        "13"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 27÷9，结果为 3。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2023,
-      "question": "18÷2 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "10",
-        "8",
-        "9",
-        "19"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 18÷2，结果为 9。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2024,
-      "question": "48÷6 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "9",
-        "7",
-        "18",
-        "8"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 48÷6，结果为 8。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2025,
-      "question": "23+18-15 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "26",
-        "27",
-        "25",
-        "36"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 23+18-15，结果为 26。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2026,
-      "question": "50-24+17 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "44",
-        "43",
-        "42",
-        "53"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 50-24+17，结果为 43。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2027,
-      "question": "6×3+8 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "27",
-        "25",
-        "26",
-        "36"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 6×3+8，结果为 26。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2028,
-      "question": "20-4×2 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "13",
-        "11",
-        "22",
-        "12"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 20-4×2，结果为 12。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2029,
-      "question": "45÷5+7 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "16",
-        "17",
-        "15",
-        "26"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 45÷5+7，结果为 16。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2030,
-      "question": "30-12÷3 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "27",
-        "26",
-        "25",
-        "36"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 30-12÷3，结果为 26。",
-      "tags": [
-        "口算",
-        "表内乘除"
-      ]
-    },
-    {
-      "id": 2031,
-      "question": "1米 = ? 厘米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "101",
-        "110",
-        "100",
-        "99"
-      ],
-      "correct_index": 2,
-      "explanation": "1米 = 100厘米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2032,
-      "question": "3米 = ? 厘米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "301",
-        "310",
-        "299",
-        "300"
-      ],
-      "correct_index": 3,
-      "explanation": "3米 = 300厘米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2033,
-      "question": "5米 = ? 厘米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "500",
-        "501",
-        "510",
-        "499"
-      ],
-      "correct_index": 0,
-      "explanation": "5米 = 500厘米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2034,
-      "question": "2米 = ? 分米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "21",
-        "20",
-        "30",
-        "19"
-      ],
-      "correct_index": 1,
-      "explanation": "2米 = 20分米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2035,
-      "question": "1时 = ? 分",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "61",
-        "70",
-        "60",
-        "59"
-      ],
-      "correct_index": 2,
-      "explanation": "1时 = 60分，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2036,
-      "question": "2时 = ? 分",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "121",
-        "130",
-        "119",
-        "120"
-      ],
-      "correct_index": 3,
-      "explanation": "2时 = 120分，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2037,
-      "question": "1分 = ? 秒",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "60",
-        "61",
-        "70",
-        "59"
-      ],
-      "correct_index": 0,
-      "explanation": "1分 = 60秒，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2038,
-      "question": "3分 = ? 秒",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "181",
-        "180",
-        "190",
-        "179"
-      ],
-      "correct_index": 1,
-      "explanation": "3分 = 180秒，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2039,
-      "question": "4米 = ? 厘米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "401",
-        "410",
-        "400",
-        "399"
-      ],
-      "correct_index": 2,
-      "explanation": "4米 = 400厘米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2040,
-      "question": "10分米 = ? 厘米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "101",
-        "110",
-        "99",
-        "100"
-      ],
-      "correct_index": 3,
-      "explanation": "10分米 = 100厘米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2041,
-      "question": "4时 = ? 分",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "240",
-        "241",
-        "250",
-        "239"
-      ],
-      "correct_index": 0,
-      "explanation": "4时 = 240分，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2042,
-      "question": "6分 = ? 秒",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "361",
-        "360",
-        "370",
-        "359"
-      ],
-      "correct_index": 1,
-      "explanation": "6分 = 360秒，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 2043,
-      "question": "乘法口诀“三七（ ）”，括号里填？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "二十",
-        "二十四",
-        "二十一",
-        "十八"
-      ],
-      "correct_index": 2,
-      "explanation": "三七二十一。",
-      "tags": [
-        "乘法口诀"
-      ]
-    },
-    {
-      "id": 2044,
-      "question": "乘法口诀“六八（ ）”，括号里填？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "四十二",
-        "五十四",
-        "三十六",
-        "四十八"
-      ],
-      "correct_index": 3,
-      "explanation": "六八四十八。",
-      "tags": [
-        "乘法口诀"
-      ]
-    },
-    {
-      "id": 2045,
-      "question": "4个6相加写成乘法算式是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "4×6",
-        "4+6",
-        "6+4",
-        "4+4+4+4+4+4"
-      ],
-      "correct_index": 0,
-      "explanation": "求几个相同加数的和用乘法：4×6。",
-      "tags": [
-        "乘法意义"
-      ]
-    },
-    {
-      "id": 2046,
-      "question": "100里面有几个十？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "1个",
-        "10个",
-        "100个",
-        "5个"
-      ],
-      "correct_index": 1,
-      "explanation": "10个十是100。",
-      "tags": [
-        "数的组成"
-      ]
-    },
-    {
-      "id": 2047,
-      "question": "一个四位数，从右边起第一位是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "十位",
-        "百位",
-        "个位",
-        "千位"
-      ],
-      "correct_index": 2,
-      "explanation": "从右起依次是个十百千。",
-      "tags": [
-        "数位"
-      ]
-    },
-    {
-      "id": 2048,
-      "question": "3005读作？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "三千五",
-        "三百零五",
-        "三千零五十",
-        "三千零五"
-      ],
-      "correct_index": 3,
-      "explanation": "中间有0要读出来，读作三千零五。",
-      "tags": [
-        "读数"
-      ]
-    },
-    {
-      "id": 2049,
-      "question": "最小的四位数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "1000",
-        "100",
-        "1111",
-        "999"
-      ],
-      "correct_index": 0,
-      "explanation": "最小的四位数是1000。",
-      "tags": [
-        "数的认识"
-      ]
-    },
-    {
-      "id": 2050,
-      "question": "与999相邻的数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "997和998",
-        "998和1000",
-        "1000和1001",
-        "998和999"
-      ],
-      "correct_index": 1,
-      "explanation": "999前面是998，后面是1000。",
-      "tags": [
-        "相邻数"
-      ]
-    },
-    {
-      "id": 2051,
-      "question": "计算加减混合时，要按什么顺序？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "先加后减",
-        "先减后加",
-        "从左往右",
-        "随便"
-      ],
-      "correct_index": 2,
-      "explanation": "同级运算从左往右算。",
-      "tags": [
-        "运算顺序"
-      ]
-    },
-    {
-      "id": 2052,
-      "question": "在没有括号的算式里，有乘法又有加法，先算？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "加法",
-        "随便",
-        "从右往左",
-        "乘法"
-      ],
-      "correct_index": 3,
-      "explanation": "先乘除后加减。",
-      "tags": [
-        "运算顺序"
-      ]
-    },
-    {
-      "id": 2053,
-      "question": "24里面有几个6？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "4个",
-        "6个",
-        "3个",
-        "18个"
-      ],
-      "correct_index": 0,
-      "explanation": "24÷6=4。",
-      "tags": [
-        "除法意义"
-      ]
-    },
-    {
-      "id": 2054,
-      "question": "把15平均分成3份，每份是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "3",
-        "5",
-        "12",
-        "45"
-      ],
-      "correct_index": 1,
-      "explanation": "15÷3=5。",
-      "tags": [
-        "平均分"
-      ]
-    },
-    {
-      "id": 2055,
-      "question": "5个8相加是多少？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "13",
-        "35",
-        "40",
-        "45"
-      ],
-      "correct_index": 2,
-      "explanation": "5×8=40。",
-      "tags": [
-        "乘法"
-      ]
-    },
-    {
-      "id": 2056,
-      "question": "1时等于多少分？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "10分",
-        "100分",
-        "12分",
-        "60分"
-      ],
-      "correct_index": 3,
-      "explanation": "1时=60分。",
-      "tags": [
-        "时间"
-      ]
-    },
-    {
-      "id": 2057,
-      "question": "时针从数字3走到6，经过了几时？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "3时",
-        "6时",
-        "9时",
-        "2时"
-      ],
-      "correct_index": 0,
-      "explanation": "6-3=3（时）。",
-      "tags": [
-        "钟表"
-      ]
-    },
-    {
-      "id": 2058,
-      "question": "在○里填上＞、＜或＝：4×5○20",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "＞",
-        "＝",
-        "＜",
-        "无法比较"
-      ],
-      "correct_index": 1,
-      "explanation": "4×5=20，填等于。",
-      "tags": [
-        "比较"
-      ]
-    },
-    {
-      "id": 2059,
-      "question": "36÷4=9，其中除数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "36",
-        "9",
-        "4",
-        "36÷4"
-      ],
-      "correct_index": 2,
-      "explanation": "除号后面的数是除数，即4。",
-      "tags": [
-        "除法各部分"
-      ]
-    },
-    {
-      "id": 2060,
-      "question": "一个数由5个千和3个十组成，这个数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "5300",
-        "5003",
-        "530",
-        "5030"
-      ],
-      "correct_index": 3,
-      "explanation": "5个千5000加3个十30=5030。",
-      "tags": [
-        "数的组成"
-      ]
-    },
-    {
-      "id": 2061,
-      "question": "999再添1是？",
-      "type": "数与代数",
-      "difficulty": 2,
-      "options": [
-        "1000",
-        "998",
-        "1001",
-        "990"
-      ],
-      "correct_index": 0,
-      "explanation": "999+1=1000。",
-      "tags": [
-        "数的认识"
-      ]
-    },
-    {
-      "id": 2062,
-      "question": "一支铅笔大约长18？",
-      "type": "数与代数",
-      "difficulty": 2,
-      "options": [
-        "米",
-        "厘米",
-        "元",
-        "时"
-      ],
-      "correct_index": 1,
-      "explanation": "铅笔长度用厘米作单位。",
-      "tags": [
-        "长度单位"
-      ]
-    },
-    {
-      "id": 2063,
-      "question": "一个角有几个顶点？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "2个",
-        "3个",
-        "1个",
-        "4个"
-      ],
-      "correct_index": 2,
-      "explanation": "一个角有1个顶点和2条边。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2064,
-      "question": "直角是多少度？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "180度",
-        "60度",
-        "45度",
-        "90度"
-      ],
-      "correct_index": 3,
-      "explanation": "直角等于90度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2065,
-      "question": "三角尺上的直角和黑板上的直角相比？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "一样大",
-        "黑板上大",
-        "三角尺上大",
-        "无法比较"
-      ],
-      "correct_index": 0,
-      "explanation": "直角都是90度，一样大。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2066,
-      "question": "比直角小的角叫？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "钝角",
-        "锐角",
-        "平角",
-        "周角"
-      ],
-      "correct_index": 1,
-      "explanation": "比直角小的角是锐角。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2067,
-      "question": "线段有几个端点？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "1个",
-        "0个",
-        "2个",
-        "3个"
-      ],
-      "correct_index": 2,
-      "explanation": "线段有两个端点。",
-      "tags": [
-        "线段"
-      ]
-    },
-    {
-      "id": 2068,
-      "question": "长方形和正方形都是几条边？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "3条",
-        "5条",
-        "6条",
-        "4条"
-      ],
-      "correct_index": 3,
-      "explanation": "都是四边形。",
-      "tags": [
-        "图形"
-      ]
-    },
-    {
-      "id": 2069,
-      "question": "正方形的四个角都是？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "直角",
-        "锐角",
-        "钝角",
-        "不知道"
-      ],
-      "correct_index": 0,
-      "explanation": "正方形四个角都是直角。",
-      "tags": [
-        "图形"
-      ]
-    },
-    {
-      "id": 2070,
-      "question": "角的大小和什么有关？",
-      "type": "图形几何",
-      "difficulty": 3,
-      "options": [
-        "边的长短",
-        "两边张开的大小",
-        "边的粗细",
-        "颜色"
-      ],
-      "correct_index": 1,
-      "explanation": "角的大小看两边张开程度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2071,
-      "question": "从一点引出两条什么组成角？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "线段",
-        "直线",
-        "射线",
-        "曲线"
-      ],
-      "correct_index": 2,
-      "explanation": "从一点引出两条射线组成角。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2072,
-      "question": "黑板的角一般是？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "锐角",
-        "钝角",
-        "没有角",
-        "直角"
-      ],
-      "correct_index": 3,
-      "explanation": "黑板四个角都是直角。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2073,
-      "question": "我们的手臂向两侧平举打开，大概形成？",
-      "type": "图形几何",
-      "difficulty": 3,
-      "options": [
-        "平角",
-        "锐角",
-        "直角",
-        "周角"
-      ],
-      "correct_index": 0,
-      "explanation": "手臂成一条直线是平角180度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 2074,
-      "question": "量比较短的物体，常用什么作单位？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "米",
-        "厘米",
-        "千米",
-        "时"
-      ],
-      "correct_index": 1,
-      "explanation": "短物体用厘米。",
-      "tags": [
-        "长度"
-      ]
-    },
-    {
-      "id": 2075,
-      "question": "黑板大约长4？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "厘米",
-        "元",
-        "米",
-        "时"
-      ],
-      "correct_index": 2,
-      "explanation": "黑板长用米作单位。",
-      "tags": [
-        "长度"
-      ]
-    },
-    {
-      "id": 2076,
-      "question": "正方形是特殊的什么图形？",
-      "type": "图形几何",
-      "difficulty": 3,
-      "options": [
-        "三角形",
-        "圆",
-        "平行四边形",
-        "长方形"
-      ],
-      "correct_index": 3,
-      "explanation": "正方形是特殊的长方形。",
-      "tags": [
-        "图形"
-      ]
-    },
-    {
-      "id": 2077,
-      "question": "要统计全班同学的身高情况，适合用？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "画正字记录",
-        "不记录",
-        "凭感觉",
-        "随便写"
-      ],
-      "correct_index": 0,
-      "explanation": "收集数据用画正字法。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 2078,
-      "question": "袋里有4个红球2个黄球，摸到哪种球可能性大？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "黄球",
-        "红球",
-        "一样大",
-        "都摸不到"
-      ],
-      "correct_index": 1,
-      "explanation": "红球数量多，可能性大。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 2079,
-      "question": "太阳从东方升起，这是？",
-      "type": "统计概率",
-      "difficulty": 1,
-      "options": [
-        "可能的",
-        "不可能的",
-        "一定的",
-        "不确定的"
-      ],
-      "correct_index": 2,
-      "explanation": "东升西落是确定的。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 2080,
-      "question": "明天会下雨，这是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "一定的",
-        "不可能的",
-        "确定的",
-        "可能的"
-      ],
-      "correct_index": 3,
-      "explanation": "明天天气不确定，是可能事件。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 2081,
-      "question": "下面哪个图能清楚看出数量多少？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "条形统计图",
-        "一句话",
-        "随便画",
-        "不用图"
-      ],
-      "correct_index": 0,
-      "explanation": "条形图能直观看出数量。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 2082,
-      "question": "盒子里只有红球，摸出一个？",
-      "type": "统计概率",
-      "difficulty": 1,
-      "options": [
-        "可能是白球",
-        "一定是红球",
-        "可能是蓝球",
-        "是黄球"
-      ],
-      "correct_index": 1,
-      "explanation": "只有红球，一定摸到红球。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 2083,
-      "question": "掷骰子（1-6点），朝上的点数可能是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "一定是1",
-        "一定是6",
-        "1到6都可能",
-        "不可能是3"
-      ],
-      "correct_index": 2,
-      "explanation": "骰子六个面都可能朝上。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 2084,
-      "question": "要比较两组数据谁多谁少，先做什么？",
-      "type": "统计概率",
-      "difficulty": 3,
-      "options": [
-        "直接猜",
-        "不用整理",
-        "随便比",
-        "分类整理数据"
-      ],
-      "correct_index": 3,
-      "explanation": "先分类整理再比较。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 2085,
-      "question": "同学们做操，每排站6人，站了4排，一共有多少人？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24人",
-        "10人",
-        "2人",
-        "18人"
-      ],
-      "correct_index": 0,
-      "explanation": "6×4=24（人）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2086,
-      "question": "有24个苹果，平均放在4个盘子里，每盘放几个？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "8个",
-        "6个",
-        "20个",
-        "4个"
-      ],
-      "correct_index": 1,
-      "explanation": "24÷4=6（个）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2087,
-      "question": "一根绳子长20米，每5米剪一段，可以剪几段？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5段",
-        "15段",
-        "4段",
-        "25段"
-      ],
-      "correct_index": 2,
-      "explanation": "20÷5=4（段）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2088,
-      "question": "小明买3本笔记本，每本4元，一共要多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "7元",
-        "1元",
-        "16元",
-        "12元"
-      ],
-      "correct_index": 3,
-      "explanation": "3×4=12（元）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2089,
-      "question": "停车场有36辆车，开走了9辆，还剩多少辆？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "27辆",
-        "45辆",
-        "26辆",
-        "28辆"
-      ],
-      "correct_index": 0,
-      "explanation": "36-9=27（辆）。",
-      "tags": [
-        "减法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2090,
-      "question": "二（1）班有男生18人，女生比男生少3人，女生有多少人？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "21人",
-        "15人",
-        "16人",
-        "14人"
-      ],
-      "correct_index": 1,
-      "explanation": "18-3=15（人）。",
-      "tags": [
-        "比少",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2091,
-      "question": "学校买来5盒粉笔，每盒8支，一共多少支？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "13支",
-        "3支",
-        "40支",
-        "45支"
-      ],
-      "correct_index": 2,
-      "explanation": "5×8=40（支）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2092,
-      "question": "有30朵花，平均分给5个班，每班分几朵？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5朵",
-        "25朵",
-        "35朵",
-        "6朵"
-      ],
-      "correct_index": 3,
-      "explanation": "30÷5=6（朵）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2093,
-      "question": "妈妈买了4千克苹果，每千克6元，一共多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24元",
-        "10元",
-        "2元",
-        "20元"
-      ],
-      "correct_index": 0,
-      "explanation": "4×6=24（元）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2094,
-      "question": "一根木头锯成5段，要锯几次？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5次",
-        "4次",
-        "6次",
-        "3次"
-      ],
-      "correct_index": 1,
-      "explanation": "锯的次数比段数少1，5-1=4次。",
-      "tags": [
-        "植树问题",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2095,
-      "question": "小红看一本故事书，每天看6页，看了5天，一共看了多少页？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "11页",
-        "25页",
-        "30页",
-        "35页"
-      ],
-      "correct_index": 2,
-      "explanation": "6×5=30（页）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2096,
-      "question": "有18个气球，每个小朋友分2个，可以分给几个小朋友？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "16个",
-        "20个",
-        "6个",
-        "9个"
-      ],
-      "correct_index": 3,
-      "explanation": "18÷2=9（个）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2097,
-      "question": "食堂运来8袋大米，吃了5袋，还剩几袋？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "3袋",
-        "13袋",
-        "4袋",
-        "2袋"
-      ],
-      "correct_index": 0,
-      "explanation": "8-5=3（袋）。",
-      "tags": [
-        "减法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2098,
-      "question": "小明有45张邮票，送给同学9张，还剩多少张？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "54张",
-        "36张",
-        "35张",
-        "37张"
-      ],
-      "correct_index": 1,
-      "explanation": "45-9=36（张）。",
-      "tags": [
-        "减法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2099,
-      "question": "6个小朋友折纸鹤，每人折7只，一共折了多少只？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "13只",
-        "36只",
-        "42只",
-        "48只"
-      ],
-      "correct_index": 2,
-      "explanation": "6×7=42（只）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2100,
-      "question": "一根铁丝长32米，用去8米，剩下的比用去的多多少米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24米",
-        "40米",
-        "8米",
-        "16米"
-      ],
-      "correct_index": 3,
-      "explanation": "剩32-8=24米，24-8=16米。",
-      "tags": [
-        "两步",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2101,
-      "question": "商店有48个篮球，卖出30个，又运来20个，现在有多少个？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "38个",
-        "98个",
-        "58个",
-        "42个"
-      ],
-      "correct_index": 0,
-      "explanation": "48-30+20=38（个）。",
-      "tags": [
-        "两步",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2102,
-      "question": "小明有5元钱，买铅笔用了2元，还剩几元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "7元",
-        "3元",
-        "2元",
-        "4元"
-      ],
-      "correct_index": 1,
-      "explanation": "5-2=3（元）。",
-      "tags": [
-        "减法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2103,
-      "question": "同学们排队，每行站8人，站了3行，一共多少人？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "11人",
-        "5人",
-        "24人",
-        "28人"
-      ],
-      "correct_index": 2,
-      "explanation": "8×3=24（人）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2104,
-      "question": "有24颗糖，平均分给6个小朋友，每人分几颗？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5颗",
-        "18颗",
-        "30颗",
-        "4颗"
-      ],
-      "correct_index": 3,
-      "explanation": "24÷6=4（颗）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2105,
-      "question": "一本书有70页，小明第一天看了20页，第二天看了15页，还剩多少页？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "35页",
-        "105页",
-        "55页",
-        "45页"
-      ],
-      "correct_index": 0,
-      "explanation": "70-20-15=35（页）。",
-      "tags": [
-        "两步",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2106,
-      "question": "动物园有老虎6只，猴子的只数是老虎的4倍，猴子有多少只？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "10只",
-        "24只",
-        "2只",
-        "28只"
-      ],
-      "correct_index": 1,
-      "explanation": "6×4=24（只）。",
-      "tags": [
-        "倍数",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2107,
-      "question": "小红今年8岁，妈妈的年龄是她的4倍，妈妈多少岁？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "12岁",
-        "4岁",
-        "32岁",
-        "36岁"
-      ],
-      "correct_index": 2,
-      "explanation": "8×4=32（岁）。",
-      "tags": [
-        "倍数",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2108,
-      "question": "有12盆花，摆在门口两边，平均每边摆几盆？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "12盆",
-        "2盆",
-        "10盆",
-        "6盆"
-      ],
-      "correct_index": 3,
-      "explanation": "12÷2=6（盆）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2109,
-      "question": "小明买了4支钢笔，每支5元，付出20元，找回多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "0元",
-        "25元",
-        "15元",
-        "10元"
-      ],
-      "correct_index": 0,
-      "explanation": "4×5=20元，20-20=0元。",
-      "tags": [
-        "两步",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2110,
-      "question": "停车场停了7排车，每排6辆，一共停了多少辆？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "13辆",
-        "42辆",
-        "36辆",
-        "48辆"
-      ],
-      "correct_index": 1,
-      "explanation": "7×6=42（辆）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2111,
-      "question": "一根彩带长1米，剪去40厘米，还剩多少厘米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "140厘米",
-        "30厘米",
-        "60厘米",
-        "50厘米"
-      ],
-      "correct_index": 2,
-      "explanation": "1米=100厘米，100-40=60厘米。",
-      "tags": [
-        "单位换算",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2112,
-      "question": "学校买了3个足球用了27元，每个足球多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24元",
-        "30元",
-        "8元",
-        "9元"
-      ],
-      "correct_index": 3,
-      "explanation": "27÷3=9（元）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2113,
-      "question": "小红做了15朵红花，黄花比红花多7朵，黄花做了多少朵？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "22朵",
-        "8朵",
-        "16朵",
-        "23朵"
-      ],
-      "correct_index": 0,
-      "explanation": "15+7=22（朵）。",
-      "tags": [
-        "比多",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2114,
-      "question": "有36人乘车，每辆车坐9人，需要几辆车？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5辆",
-        "4辆",
-        "27辆",
-        "6辆"
-      ],
-      "correct_index": 1,
-      "explanation": "36÷9=4（辆）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2115,
-      "question": "小明从家到学校要走15分钟，7时40分出发，几时几分到校？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "8时55分",
-        "7时25分",
-        "7时55分",
-        "8时"
-      ],
-      "correct_index": 2,
-      "explanation": "7时40分+15分=7时55分。",
-      "tags": [
-        "时间",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2116,
-      "question": "果园里有苹果树8棵，梨树是苹果树的3倍，梨树有多少棵？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "11棵",
-        "5棵",
-        "28棵",
-        "24棵"
-      ],
-      "correct_index": 3,
-      "explanation": "8×3=24（棵）。",
-      "tags": [
-        "倍数",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2117,
-      "question": "一盘有8个饺子，3盘一共多少个？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24个",
-        "11个",
-        "5个",
-        "28个"
-      ],
-      "correct_index": 0,
-      "explanation": "8×3=24（个）。",
-      "tags": [
-        "乘法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2118,
-      "question": "把40本书平均分给5个小组，每个小组分几本？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "7本",
-        "8本",
-        "35本",
-        "9本"
-      ],
-      "correct_index": 1,
-      "explanation": "40÷5=8（本）。",
-      "tags": [
-        "除法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2119,
-      "question": "小明有20元，买故事书用去12元，还剩多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "32元",
-        "9元",
-        "8元",
-        "7元"
-      ],
-      "correct_index": 2,
-      "explanation": "20-12=8（元）。",
-      "tags": [
-        "减法",
-        "二年级"
-      ]
-    },
-    {
-      "id": 2120,
-      "question": "商店上午卖出玩具18件，下午卖出25件，一天共卖出多少件？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "7件",
-        "42件",
-        "44件",
-        "43件"
-      ],
-      "correct_index": 3,
-      "explanation": "18+25=43（件）。",
-      "tags": [
-        "加法",
-        "二年级"
-      ]
-    }
-  ]
+ "bank_id": "g2_math",
+ "bank_name": "小学2年级数学题库",
+ "grade": 2,
+ "subject": "math",
+ "subject_name": "数学",
+ "version": 1,
+ "updated_at": "2026-12-05",
+ "total": 120,
+ "questions": [
+  {
+   "id": 200001,
+   "question": "计算 4 × 7 时用的口诀是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "四七二十八",
+    "四七二十四",
+    "七四二十一",
+    "四八三十二"
+   ],
+   "correct_index": 0,
+   "explanation": "4 个 7 相加，口诀“四七二十八”。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200002,
+   "question": "一个因数是 6，另一个因数是 9，积是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "15",
+    "54",
+    "45",
+    "63"
+   ],
+   "correct_index": 1,
+   "explanation": "6×9=54。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200003,
+   "question": "把 24 个苹果平均分给 4 个小朋友，每人分",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "5 个",
+    "6 个",
+    "8 个",
+    "20 个"
+   ],
+   "correct_index": 1,
+   "explanation": "24÷4=6。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "情境选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200004,
+   "question": "算式 35 ÷ 7 表示",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "把 7 平均分成 35 份",
+    "35 比 7 多多少",
+    "7 个 35 相加",
+    "把 35 平均分成 7 份"
+   ],
+   "correct_index": 3,
+   "explanation": "除法表示平均分：35 平均分成 7 份，每份 5。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200005,
+   "question": "笔算 52 - 38 时，个位不够减要从十位退 1，十位算完是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "个位 2-8 不够减，退 1 后十位 5-1-3=1，结果 14。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200006,
+   "question": "3500 里面有 35 个",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "十",
+    "千",
+    "百",
+    "万"
+   ],
+   "correct_index": 2,
+   "explanation": "3500÷100=35，即 35 个百。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200007,
+   "question": "由 6 个千、2 个百和 5 个一组成的数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "625",
+    "6205",
+    "6025",
+    "62050"
+   ],
+   "correct_index": 1,
+   "explanation": "按数位写：千位 6、百位 2、个位 5，其余补 0。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200008,
+   "question": "1 米 = 100 厘米，3 米 20 厘米等于",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "32 厘米",
+    "320 厘米",
+    "302 厘米",
+    "120 厘米"
+   ],
+   "correct_index": 1,
+   "explanation": "3 米=300 厘米，再加 20 厘米是 320 厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200009,
+   "question": "三角尺上最大的角是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "锐角",
+    "钝角",
+    "直角",
+    "平角"
+   ],
+   "correct_index": 2,
+   "explanation": "三角尺的三个角中有一个直角，它是最大的角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200010,
+   "question": "一个角比直角大，这个角是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "锐角",
+    "钝角",
+    "直角",
+    "平角"
+   ],
+   "correct_index": 1,
+   "explanation": "比直角大的角叫钝角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200011,
+   "question": "从正面观察一个正方体，看到的图形是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "长方形",
+    "正方形",
+    "三角形",
+    "圆"
+   ],
+   "correct_index": 1,
+   "explanation": "正方体每个面都是正方形，从正面看是正方形。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200012,
+   "question": "用 4 个同样的小正方体排成一行，从正面看到",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "4 个正方形",
+    "1 个正方形",
+    "2 个正方形",
+    "8 个正方形"
+   ],
+   "correct_index": 0,
+   "explanation": "4 个排一行，正面依次可见 4 个面。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200013,
+   "question": "记录数据时，用“正”字记数法，一个“正”字表示",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "4 个",
+    "10 个",
+    "5 个",
+    "1 个"
+   ],
+   "correct_index": 2,
+   "explanation": "“正”字 5 画，每画记 1 个。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200014,
+   "question": "算式 12 + 3 × 4 中，应先算",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "12 + 3",
+    "12 + 4",
+    "从左往右依次算",
+    "3 × 4"
+   ],
+   "correct_index": 3,
+   "explanation": "有乘有加，先算乘法再算加法。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "理解选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200015,
+   "question": "每盒装 6 个鸡蛋，买 3 盒，吃掉 5 个，还剩",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "23 个",
+    "8 个",
+    "18 个",
+    "13 个"
+   ],
+   "correct_index": 3,
+   "explanation": "先算 6×3=18，再减 5 得 13。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "情境选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200016,
+   "question": "计算 7 × 8 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "63",
+    "49",
+    "15",
+    "56"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 56。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200017,
+   "question": "计算 6 × 7 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "42",
+    "48",
+    "36",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 42。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200018,
+   "question": "计算 9 × 4 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "45",
+    "36",
+    "27",
+    "13"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 36。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200019,
+   "question": "计算 8 × 5 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "48",
+    "40",
+    "32",
+    "13"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 40。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200020,
+   "question": "计算 7 × 6 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "49",
+    "35",
+    "42",
+    "13"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 42。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200021,
+   "question": "计算 9 × 7 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "63",
+    "72",
+    "54",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 63。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200022,
+   "question": "计算 8 × 9 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "80",
+    "72",
+    "64",
+    "17"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 72。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200023,
+   "question": "计算 6 × 8 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "54",
+    "42",
+    "14",
+    "48"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 48。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200024,
+   "question": "计算 7 × 9 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "70",
+    "56",
+    "63",
+    "16"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 63。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200025,
+   "question": "计算 5 × 8 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "45",
+    "35",
+    "13",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 40。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内乘法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200026,
+   "question": "计算 42 ÷ 7 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7",
+    "5",
+    "35",
+    "6"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 6。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200027,
+   "question": "计算 56 ÷ 8 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7",
+    "8",
+    "6",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 7。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200028,
+   "question": "计算 36 ÷ 6 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7",
+    "5",
+    "30",
+    "6"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 6。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200029,
+   "question": "计算 45 ÷ 5 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "10",
+    "9",
+    "8",
+    "40"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 9。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200030,
+   "question": "计算 64 ÷ 8 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "8",
+    "9",
+    "7",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 8。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200031,
+   "question": "计算 63 ÷ 9 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "8",
+    "6",
+    "7",
+    "54"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 7。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200032,
+   "question": "计算 48 ÷ 6 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "9",
+    "8",
+    "7",
+    "42"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 8。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200033,
+   "question": "计算 72 ÷ 9 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "9",
+    "8",
+    "7",
+    "63"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 8。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200034,
+   "question": "计算 81 ÷ 9 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "9",
+    "10",
+    "8",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 9。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200035,
+   "question": "计算 28 ÷ 4 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "8",
+    "6",
+    "24",
+    "7"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 7。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "表内除法",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200036,
+   "question": "笔算 47 + 35 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "92",
+    "72",
+    "82",
+    "83"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 82。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200037,
+   "question": "笔算 58 + 24 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "92",
+    "72",
+    "82",
+    "83"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 82。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200038,
+   "question": "笔算 36 + 49 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "95",
+    "75",
+    "86",
+    "85"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 85。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200039,
+   "question": "笔算 63 + 28 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "101",
+    "81",
+    "91",
+    "92"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 91。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200040,
+   "question": "笔算 55 + 37 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "102",
+    "82",
+    "92",
+    "93"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 92。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200041,
+   "question": "笔算 42 + 39 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "91",
+    "71",
+    "81",
+    "82"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 81。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200042,
+   "question": "笔算 29 + 46 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "75",
+    "85",
+    "65",
+    "76"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 75。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200043,
+   "question": "笔算 51 + 38 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "89",
+    "99",
+    "79",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 89。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200044,
+   "question": "笔算 64 + 27 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "101",
+    "91",
+    "81",
+    "92"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 91。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200045,
+   "question": "笔算 33 + 49 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "92",
+    "82",
+    "72",
+    "83"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 82。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200046,
+   "question": "笔算 58 + 36 =",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "94",
+    "104",
+    "84",
+    "95"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 94。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "100以内加减竖式",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200047,
+   "question": "2400 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "25",
+    "23",
+    "240",
+    "24"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 24。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200048,
+   "question": "3600 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "37",
+    "36",
+    "35",
+    "360"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 36。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200049,
+   "question": "5800 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "59",
+    "57",
+    "580",
+    "58"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 58。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200050,
+   "question": "7200 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "72",
+    "73",
+    "71",
+    "720"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 72。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200051,
+   "question": "4500 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "46",
+    "45",
+    "44",
+    "450"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 45。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200052,
+   "question": "6300 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "63",
+    "64",
+    "62",
+    "630"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 63。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200053,
+   "question": "8100 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "82",
+    "81",
+    "80",
+    "810"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 81。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200054,
+   "question": "9200 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "93",
+    "91",
+    "920",
+    "92"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 92。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200055,
+   "question": "1700 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "18",
+    "17",
+    "16",
+    "170"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 17。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200056,
+   "question": "5300 里面有 100 个百",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "54",
+    "52",
+    "53",
+    "530"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 53。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "万以内数的认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200057,
+   "question": "2 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "20",
+    "200",
+    "2",
+    "300"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 200。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200058,
+   "question": "4 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "40",
+    "4",
+    "400",
+    "500"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 400。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200059,
+   "question": "5 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "500",
+    "50",
+    "5",
+    "600"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 500。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200060,
+   "question": "6 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "60",
+    "600",
+    "6",
+    "700"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 600。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200061,
+   "question": "7 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "70",
+    "7",
+    "700",
+    "800"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 700。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200062,
+   "question": "8 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "80",
+    "8",
+    "800",
+    "900"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 800。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200063,
+   "question": "9 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "90",
+    "9",
+    "1000",
+    "900"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 900。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200064,
+   "question": "3 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "30",
+    "3",
+    "400",
+    "300"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 300。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200065,
+   "question": "12 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "1200",
+    "120",
+    "12",
+    "1300"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 1200。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200066,
+   "question": "15 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "150",
+    "15",
+    "1500",
+    "1600"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 1500。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200067,
+   "question": "18 米等于多少厘米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "1800",
+    "180",
+    "18",
+    "1900"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 1800。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "长度单位",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200068,
+   "question": "一个直角和一个 10° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "10°",
+    "170°",
+    "100°",
+    "80°"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 100°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200069,
+   "question": "一个直角和一个 20° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "20°",
+    "110°",
+    "160°",
+    "70°"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 110°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200070,
+   "question": "一个直角和一个 30° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "120°",
+    "30°",
+    "150°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 120°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200071,
+   "question": "一个直角和一个 40° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "40°",
+    "140°",
+    "50°",
+    "130°"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 130°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200072,
+   "question": "一个直角和一个 50° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "140°",
+    "50°",
+    "130°",
+    "40°"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 140°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200073,
+   "question": "一个直角和一个 60° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "60°",
+    "120°",
+    "150°",
+    "30°"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 150°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200074,
+   "question": "一个直角和一个 70° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "160°",
+    "70°",
+    "110°",
+    "20°"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 160°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200075,
+   "question": "一个直角和一个 80° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "170°",
+    "80°",
+    "100°",
+    "10°"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 170°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200076,
+   "question": "一个直角和一个 15° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "15°",
+    "165°",
+    "75°",
+    "105°"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 105°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200077,
+   "question": "一个直角和一个 25° 的角合起来是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "115°",
+    "25°",
+    "155°",
+    "65°"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 115°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的初步认识",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200078,
+   "question": "把 2 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "3 个",
+    "4 个",
+    "2 个"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 2 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200079,
+   "question": "把 3 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "4 个",
+    "3 个",
+    "6 个"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 3 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200080,
+   "question": "把 5 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "6 个",
+    "10 个",
+    "5 个"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 5 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200081,
+   "question": "把 6 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "6 个",
+    "1 个",
+    "7 个",
+    "12 个"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 6 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200082,
+   "question": "把 7 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "7 个",
+    "8 个",
+    "14 个"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 7 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200083,
+   "question": "把 8 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "9 个",
+    "16 个",
+    "8 个"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 8 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200084,
+   "question": "把 9 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "9 个",
+    "10 个",
+    "18 个"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 9 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200085,
+   "question": "把 10 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "10 个",
+    "1 个",
+    "11 个",
+    "20 个"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 10 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200086,
+   "question": "把 11 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1 个",
+    "12 个",
+    "22 个",
+    "11 个"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 11 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200087,
+   "question": "把 12 个同样的小正方体排成一行，从正面看到几个正方形",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "12 个",
+    "1 个",
+    "13 个",
+    "24 个"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 12 个。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "观察物体",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200088,
+   "question": "统计表中，第一组 12 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "4",
+    "21",
+    "19",
+    "20"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 20。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200089,
+   "question": "统计表中，第一组 13 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "5",
+    "22",
+    "20",
+    "21"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 21。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200090,
+   "question": "统计表中，第一组 14 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "6",
+    "22",
+    "23",
+    "21"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 22。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200091,
+   "question": "统计表中，第一组 15 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "23",
+    "7",
+    "24",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 23。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200092,
+   "question": "统计表中，第一组 16 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "8",
+    "25",
+    "24",
+    "23"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 24。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200093,
+   "question": "统计表中，第一组 17 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "25",
+    "9",
+    "26",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 25。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200094,
+   "question": "统计表中，第一组 18 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "10",
+    "27",
+    "26",
+    "25"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 26。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200095,
+   "question": "统计表中，第一组 19 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "11",
+    "28",
+    "26",
+    "27"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 27。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200096,
+   "question": "统计表中，第一组 20 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "12",
+    "29",
+    "27",
+    "28"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 28。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200097,
+   "question": "统计表中，第一组 21 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "13",
+    "29",
+    "30",
+    "28"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 29。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200098,
+   "question": "统计表中，第一组 22 人、第二组 8 人，两组一共有多少人",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "14",
+    "30",
+    "31",
+    "29"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 30。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "数据收集整理",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200099,
+   "question": "计算 12 + 3 × 4 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "60",
+    "19",
+    "24",
+    "40"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 24。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200100,
+   "question": "计算 15 + 2 × 6 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "102",
+    "23",
+    "36",
+    "27"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 27。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200101,
+   "question": "计算 20 + 4 × 5 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "120",
+    "29",
+    "40",
+    "85"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 40。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200102,
+   "question": "计算 18 + 3 × 7 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "39",
+    "147",
+    "28",
+    "61"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 39。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200103,
+   "question": "计算 25 + 2 × 9 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "243",
+    "36",
+    "43",
+    "59"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 43。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200104,
+   "question": "计算 30 + 5 × 6 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "60",
+    "210",
+    "41",
+    "156"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 60。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200105,
+   "question": "计算 16 + 4 × 3 =",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "60",
+    "23",
+    "67",
+    "28"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 28。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200106,
+   "question": "计算 24 + 3 × 8 =",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "216",
+    "48",
+    "35",
+    "80"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 48。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200107,
+   "question": "计算 14 + 2 × 7 =",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "112",
+    "23",
+    "28",
+    "35"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 28。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200108,
+   "question": "计算 28 + 4 × 6 =",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "192",
+    "52",
+    "38",
+    "118"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 52。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200109,
+   "question": "计算 21 + 3 × 5 =",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "120",
+    "29",
+    "36",
+    "68"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 36。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "混合运算",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200110,
+   "question": "每盒装 5 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "20",
+    "15",
+    "-10",
+    "10"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 10。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200111,
+   "question": "每盒装 6 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "23",
+    "18",
+    "13",
+    "-12"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 13。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200112,
+   "question": "每盒装 7 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "16",
+    "26",
+    "21",
+    "-14"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 16。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200113,
+   "question": "每盒装 8 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "29",
+    "24",
+    "-16",
+    "19"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 19。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200114,
+   "question": "每盒装 9 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "32",
+    "27",
+    "-18",
+    "22"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 22。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200115,
+   "question": "每盒装 10 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "35",
+    "25",
+    "30",
+    "-20"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 25。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200116,
+   "question": "每盒装 11 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "38",
+    "33",
+    "28",
+    "-22"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 28。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200117,
+   "question": "每盒装 12 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "31",
+    "41",
+    "36",
+    "-24"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 31。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200118,
+   "question": "每盒装 13 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "44",
+    "34",
+    "39",
+    "-26"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 34。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200119,
+   "question": "每盒装 14 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "47",
+    "42",
+    "37",
+    "-28"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 37。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  },
+  {
+   "id": 200120,
+   "question": "每盒装 15 个，买 3 盒，吃掉 5 个，还剩多少个",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "50",
+    "45",
+    "40",
+    "-30"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 40。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "两步解决问题",
+    "直接选择",
+    "二年级"
+   ]
+  }
+ ]
 }

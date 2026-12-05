@@ -1,2116 +1,2532 @@
 {
-  "bank_id": "grade4_math",
-  "bank_name": "四年级数学",
-  "grade": 4,
-  "subject": "math",
-  "subject_name": "数学",
-  "version": 2,
-  "updated_at": "2026-11-02T08:00:00Z",
-  "total": 120,
-  "questions": [
-    {
-      "id": 4001,
-      "question": "123×12 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "1476",
-        "1477",
-        "1475",
-        "1486"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 123×12，结果为 1476。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4002,
-      "question": "234×11 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "2575",
-        "2574",
-        "2573",
-        "2584"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 234×11，结果为 2574。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4003,
-      "question": "312×13 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "4057",
-        "4055",
-        "4056",
-        "4066"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 312×13，结果为 4056。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4004,
-      "question": "230×40 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "9201",
-        "9199",
-        "9210",
-        "9200"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 230×40，结果为 9200。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4005,
-      "question": "120×30 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "3600",
-        "3601",
-        "3599",
-        "3610"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 120×30，结果为 3600。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4006,
-      "question": "250×20 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "5001",
-        "5000",
-        "4999",
-        "5010"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 250×20，结果为 5000。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4007,
-      "question": "360÷12 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "31",
-        "29",
-        "30",
-        "40"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 360÷12，结果为 30。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4008,
-      "question": "520÷13 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "41",
-        "39",
-        "50",
-        "40"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 520÷13，结果为 40。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4009,
-      "question": "720÷18 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "40",
-        "41",
-        "39",
-        "50"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 720÷18，结果为 40。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4010,
-      "question": "840÷21 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "41",
-        "40",
-        "39",
-        "50"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 840÷21，结果为 40。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4011,
-      "question": "960÷32 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "31",
-        "29",
-        "30",
-        "40"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 960÷32，结果为 30。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4012,
-      "question": "650÷13 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "51",
-        "49",
-        "60",
-        "50"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 650÷13，结果为 50。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4013,
-      "question": "25×4×7 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "700",
-        "701",
-        "699",
-        "710"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 25×4×7，结果为 700。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4014,
-      "question": "125×8 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "1001",
-        "1000",
-        "999",
-        "1010"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 125×8，结果为 1000。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4015,
-      "question": "45+55+38 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "139",
-        "137",
-        "138",
-        "148"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 45+55+38，结果为 138。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4016,
-      "question": "125×16 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "2001",
-        "1999",
-        "2010",
-        "2000"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 125×16，结果为 2000。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4017,
-      "question": "3.25+1.75 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "5",
-        "6",
-        "4",
-        "15"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 3.25+1.75，结果为 5。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4018,
-      "question": "10-3.6 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "7.4",
-        "6.4",
-        "5.4",
-        "16.4"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 10-3.6，结果为 6.4。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4019,
-      "question": "5.4+4.6 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "11",
-        "9",
-        "10",
-        "20"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 5.4+4.6，结果为 10。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4020,
-      "question": "8.7-2.9 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "6.8",
-        "4.8",
-        "15.8",
-        "5.8"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 8.7-2.9，结果为 5.8。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4021,
-      "question": "120+80÷4 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "140",
-        "141",
-        "139",
-        "150"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 120+80÷4，结果为 140。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4022,
-      "question": "(25+15)×4 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "161",
-        "160",
-        "159",
-        "170"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 (25+15)×4，结果为 160。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4023,
-      "question": "360-120÷6 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "341",
-        "339",
-        "340",
-        "350"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 360-120÷6，结果为 340。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4024,
-      "question": "72÷8×5 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "46",
-        "44",
-        "55",
-        "45"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 72÷8×5，结果为 45。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4025,
-      "question": "25×(4+8) = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "300",
-        "301",
-        "299",
-        "310"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 25×(4+8)，结果为 300。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4026,
-      "question": "99×38+38 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "3801",
-        "3800",
-        "3799",
-        "3810"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 99×38+38，结果为 3800。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4027,
-      "question": "101×56 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "5657",
-        "5655",
-        "5656",
-        "5666"
-      ],
-      "correct_index": 2,
-      "explanation": "计算算式 101×56，结果为 5656。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4028,
-      "question": "630÷42 = ?",
-      "type": "math_calculation",
-      "difficulty": 3,
-      "options": [
-        "16",
-        "14",
-        "25",
-        "15"
-      ],
-      "correct_index": 3,
-      "explanation": "计算算式 630÷42，结果为 15。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4029,
-      "question": "4.05+2.95 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "7",
-        "8",
-        "6",
-        "17"
-      ],
-      "correct_index": 0,
-      "explanation": "计算算式 4.05+2.95，结果为 7。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4030,
-      "question": "15.6-5.6 = ?",
-      "type": "math_calculation",
-      "difficulty": 1,
-      "options": [
-        "11",
-        "10",
-        "9",
-        "20"
-      ],
-      "correct_index": 1,
-      "explanation": "计算算式 15.6-5.6，结果为 10。",
-      "tags": [
-        "口算",
-        "运算律"
-      ]
-    },
-    {
-      "id": 4031,
-      "question": "1公顷 = ? 平方米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "10001",
-        "10010",
-        "10000",
-        "9999"
-      ],
-      "correct_index": 2,
-      "explanation": "1公顷 = 10000平方米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4032,
-      "question": "3公顷 = ? 平方米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "30001",
-        "30010",
-        "29999",
-        "30000"
-      ],
-      "correct_index": 3,
-      "explanation": "3公顷 = 30000平方米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4033,
-      "question": "1平方千米 = ? 公顷",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "100",
-        "101",
-        "110",
-        "99"
-      ],
-      "correct_index": 0,
-      "explanation": "1平方千米 = 100公顷，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4034,
-      "question": "5平方千米 = ? 公顷",
-      "type": "单位换算",
-      "difficulty": 3,
-      "options": [
-        "501",
-        "500",
-        "510",
-        "499"
-      ],
-      "correct_index": 1,
-      "explanation": "5平方千米 = 500公顷，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4035,
-      "question": "2升 = ? 毫升",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "2001",
-        "2010",
-        "2000",
-        "1999"
-      ],
-      "correct_index": 2,
-      "explanation": "2升 = 2000毫升，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4036,
-      "question": "4升 = ? 毫升",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "4001",
-        "4010",
-        "3999",
-        "4000"
-      ],
-      "correct_index": 3,
-      "explanation": "4升 = 4000毫升，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4037,
-      "question": "1平方千米 = ? 平方米",
-      "type": "单位换算",
-      "difficulty": 3,
-      "options": [
-        "1000000",
-        "1000001",
-        "1000010",
-        "999999"
-      ],
-      "correct_index": 0,
-      "explanation": "1平方千米 = 1000000平方米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4038,
-      "question": "2平方千米 = ? 公顷",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "201",
-        "200",
-        "210",
-        "199"
-      ],
-      "correct_index": 1,
-      "explanation": "2平方千米 = 200公顷，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4039,
-      "question": "6公顷 = ? 平方米",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "60001",
-        "60010",
-        "60000",
-        "59999"
-      ],
-      "correct_index": 2,
-      "explanation": "6公顷 = 60000平方米，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4040,
-      "question": "3升 = ? 毫升",
-      "type": "单位换算",
-      "difficulty": 1,
-      "options": [
-        "3001",
-        "3010",
-        "2999",
-        "3000"
-      ],
-      "correct_index": 3,
-      "explanation": "3升 = 3000毫升，根据进率换算。",
-      "tags": [
-        "单位换算"
-      ]
-    },
-    {
-      "id": 4041,
-      "question": "10个一万是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "十万",
-        "一万",
-        "一百万",
-        "一千万"
-      ],
-      "correct_index": 0,
-      "explanation": "10个一万是十万。",
-      "tags": [
-        "大数认识"
-      ]
-    },
-    {
-      "id": 4042,
-      "question": "从个位起，第五位是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "千位",
-        "万位",
-        "十万位",
-        "亿位"
-      ],
-      "correct_index": 1,
-      "explanation": "个十百千万，第五位是万位。",
-      "tags": [
-        "数位"
-      ]
-    },
-    {
-      "id": 4043,
-      "question": "3050000读作？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "三百五十万",
-        "三零五万",
-        "三百零五万",
-        "三千零五万"
-      ],
-      "correct_index": 2,
-      "explanation": "3050000读作三百零五万。",
-      "tags": [
-        "读数"
-      ]
-    },
-    {
-      "id": 4044,
-      "question": "一个数的百万位上是5，其他都是0，这个数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "500000",
-        "50000000",
-        "50000",
-        "5000000"
-      ],
-      "correct_index": 3,
-      "explanation": "百万位5表示500万。",
-      "tags": [
-        "写数"
-      ]
-    },
-    {
-      "id": 4045,
-      "question": "把9600000改写成用“万”作单位的数是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "960万",
-        "96万",
-        "9600万",
-        "96000万"
-      ],
-      "correct_index": 0,
-      "explanation": "去掉末尾4个0加万，960万。",
-      "tags": [
-        "改写"
-      ]
-    },
-    {
-      "id": 4046,
-      "question": "比较两个数大小时，先比较什么？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "最高位数字",
-        "位数",
-        "个位",
-        "随便"
-      ],
-      "correct_index": 1,
-      "explanation": "位数多的数大。",
-      "tags": [
-        "比较大小"
-      ]
-    },
-    {
-      "id": 4047,
-      "question": "0.5里面有5个什么？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "0.01",
-        "1",
-        "0.1",
-        "5"
-      ],
-      "correct_index": 2,
-      "explanation": "0.5=5个0.1。",
-      "tags": [
-        "小数意义"
-      ]
-    },
-    {
-      "id": 4048,
-      "question": "0.30和0.3比较，结果是？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "0.30大",
-        "0.3大",
-        "无法比较",
-        "大小相等"
-      ],
-      "correct_index": 3,
-      "explanation": "小数末尾添0大小不变。",
-      "tags": [
-        "小数性质"
-      ]
-    },
-    {
-      "id": 4049,
-      "question": "把0.6改写成以百分之一为单位的数是？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "0.60",
-        "0.06",
-        "6.0",
-        "0.006"
-      ],
-      "correct_index": 0,
-      "explanation": "百分之一为单位即两位小数0.60。",
-      "tags": [
-        "小数性质"
-      ]
-    },
-    {
-      "id": 4050,
-      "question": "小数点右边第二位是什么位？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "十分位",
-        "百分位",
-        "千分位",
-        "个位"
-      ],
-      "correct_index": 1,
-      "explanation": "第一位十分位，第二位百分位。",
-      "tags": [
-        "数位"
-      ]
-    },
-    {
-      "id": 4051,
-      "question": "加法交换律用字母表示是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "a×b=b×a",
-        "(a+b)+c=a+(b+c)",
-        "a+b=b+a",
-        "a-b=b-a"
-      ],
-      "correct_index": 2,
-      "explanation": "交换律a+b=b+a。",
-      "tags": [
-        "运算律"
-      ]
-    },
-    {
-      "id": 4052,
-      "question": "乘法分配律是？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "a×b=b×a",
-        "a+b=b+a",
-        "(a×b)×c=a×(b×c)",
-        "(a+b)×c=a×c+b×c"
-      ],
-      "correct_index": 3,
-      "explanation": "分配律：(a+b)c=ac+bc。",
-      "tags": [
-        "运算律"
-      ]
-    },
-    {
-      "id": 4053,
-      "question": "25×(4+8)用简便方法等于？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "25×4+25×8",
-        "25×4+8",
-        "25×8+4",
-        "25×4×8"
-      ],
-      "correct_index": 0,
-      "explanation": "用分配律展开。",
-      "tags": [
-        "简便计算"
-      ]
-    },
-    {
-      "id": 4054,
-      "question": "在没有括号的算式里，先算什么？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "先加减",
-        "乘除，后算加减",
-        "从右往左",
-        "先括号外"
-      ],
-      "correct_index": 1,
-      "explanation": "先乘除后加减。",
-      "tags": [
-        "运算顺序"
-      ]
-    },
-    {
-      "id": 4055,
-      "question": "1.2里面有几个0.1？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "2个",
-        "1个",
-        "12个",
-        "120个"
-      ],
-      "correct_index": 2,
-      "explanation": "1.2=12个0.1。",
-      "tags": [
-        "小数意义"
-      ]
-    },
-    {
-      "id": 4056,
-      "question": "5角是多少元？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "5元",
-        "0.05元",
-        "50元",
-        "0.5元"
-      ],
-      "correct_index": 3,
-      "explanation": "5角=0.5元。",
-      "tags": [
-        "人民币"
-      ]
-    },
-    {
-      "id": 4057,
-      "question": "最大的七位数是？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "9999999",
-        "1000000",
-        "999999",
-        "10000000"
-      ],
-      "correct_index": 0,
-      "explanation": "七位数每位都是9最大。",
-      "tags": [
-        "大数"
-      ]
-    },
-    {
-      "id": 4058,
-      "question": "每相邻两个计数单位之间的进率是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "100",
-        "10",
-        "1000",
-        "10000"
-      ],
-      "correct_index": 1,
-      "explanation": "十进制进率是10。",
-      "tags": [
-        "计数单位"
-      ]
-    },
-    {
-      "id": 4059,
-      "question": "计算125×80，积的末尾有几个0？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "2个",
-        "3个",
-        "4个",
-        "5个"
-      ],
-      "correct_index": 2,
-      "explanation": "125×80=10000，末尾4个0。",
-      "tags": [
-        "乘法"
-      ]
-    },
-    {
-      "id": 4060,
-      "question": "把3米平均分成10份，每份是？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "3米",
-        "0.03米",
-        "30米",
-        "0.3米"
-      ],
-      "correct_index": 3,
-      "explanation": "3÷10=0.3米。",
-      "tags": [
-        "小数"
-      ]
-    },
-    {
-      "id": 4061,
-      "question": "6.05中的5在什么位上？",
-      "type": "数与代数",
-      "difficulty": 1,
-      "options": [
-        "百分位",
-        "十分位",
-        "个位",
-        "千分位"
-      ],
-      "correct_index": 0,
-      "explanation": "6.05的5在百分位。",
-      "tags": [
-        "数位"
-      ]
-    },
-    {
-      "id": 4062,
-      "question": "一个数由3个十和5个0.1组成，这个数是？",
-      "type": "数与代数",
-      "difficulty": 3,
-      "options": [
-        "3.5",
-        "30.5",
-        "30.05",
-        "35"
-      ],
-      "correct_index": 1,
-      "explanation": "3个十30加5个0.1是30.5。",
-      "tags": [
-        "小数组成"
-      ]
-    },
-    {
-      "id": 4063,
-      "question": "线段有几个端点？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "1个",
-        "0个",
-        "2个",
-        "3个"
-      ],
-      "correct_index": 2,
-      "explanation": "线段有2个端点。",
-      "tags": [
-        "线"
-      ]
-    },
-    {
-      "id": 4064,
-      "question": "从一点引出两条什么组成角？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "直线",
-        "线段",
-        "曲线",
-        "射线"
-      ],
-      "correct_index": 3,
-      "explanation": "角由一点引出两条射线。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4065,
-      "question": "角的计量单位是？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "度",
-        "米",
-        "千克",
-        "平方厘米"
-      ],
-      "correct_index": 0,
-      "explanation": "角用度作单位。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4066,
-      "question": "直角等于多少度？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "180度",
-        "90度",
-        "60度",
-        "360度"
-      ],
-      "correct_index": 1,
-      "explanation": "直角90度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4067,
-      "question": "平角等于多少度？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "90度",
-        "360度",
-        "180度",
-        "270度"
-      ],
-      "correct_index": 2,
-      "explanation": "平角180度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4068,
-      "question": "周角等于多少度？",
-      "type": "图形几何",
-      "difficulty": 1,
-      "options": [
-        "180度",
-        "90度",
-        "270度",
-        "360度"
-      ],
-      "correct_index": 3,
-      "explanation": "周角360度。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4069,
-      "question": "大于90度小于180度的角叫？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "钝角",
-        "锐角",
-        "直角",
-        "平角"
-      ],
-      "correct_index": 0,
-      "explanation": "钝角在90到180之间。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4070,
-      "question": "两条直线相交成直角时，这两条直线？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "平行",
-        "互相垂直",
-        "重合",
-        "交叉"
-      ],
-      "correct_index": 1,
-      "explanation": "成直角叫互相垂直。",
-      "tags": [
-        "垂直"
-      ]
-    },
-    {
-      "id": 4071,
-      "question": "在同一平面内不相交的两条直线叫？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "垂线",
-        "斜线",
-        "平行线",
-        "相交线"
-      ],
-      "correct_index": 2,
-      "explanation": "同一平面不相交即平行。",
-      "tags": [
-        "平行"
-      ]
-    },
-    {
-      "id": 4072,
-      "question": "平行四边形的两组对边？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "不平行",
-        "互相垂直",
-        "只有一组平行",
-        "分别平行"
-      ],
-      "correct_index": 3,
-      "explanation": "平行四边形两组对边分别平行。",
-      "tags": [
-        "平行四边形"
-      ]
-    },
-    {
-      "id": 4073,
-      "question": "梯形有几组对边平行？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "只有一组",
-        "两组",
-        "没有",
-        "四组"
-      ],
-      "correct_index": 0,
-      "explanation": "梯形只有一组对边平行。",
-      "tags": [
-        "梯形"
-      ]
-    },
-    {
-      "id": 4074,
-      "question": "1平方千米等于多少公顷？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "10公顷",
-        "100公顷",
-        "1000公顷",
-        "1公顷"
-      ],
-      "correct_index": 1,
-      "explanation": "1平方千米=100公顷。",
-      "tags": [
-        "面积单位"
-      ]
-    },
-    {
-      "id": 4075,
-      "question": "长方形相邻的两条边互相？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "平行",
-        "重合",
-        "垂直",
-        "任意"
-      ],
-      "correct_index": 2,
-      "explanation": "长方形邻边互相垂直。",
-      "tags": [
-        "垂直"
-      ]
-    },
-    {
-      "id": 4076,
-      "question": "三角板上有一个直角和两个什么角？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "钝角",
-        "平角",
-        "周角",
-        "锐角"
-      ],
-      "correct_index": 3,
-      "explanation": "三角板其余两个是锐角。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4077,
-      "question": "从直线外一点到这条直线所画的线段中，最短的是？",
-      "type": "图形几何",
-      "difficulty": 3,
-      "options": [
-        "垂直线段",
-        "任意线段",
-        "斜线",
-        "最长的"
-      ],
-      "correct_index": 0,
-      "explanation": "点到直线距离以垂线段最短。",
-      "tags": [
-        "距离"
-      ]
-    },
-    {
-      "id": 4078,
-      "question": "钟面上3时整，时针和分针成什么角？",
-      "type": "图形几何",
-      "difficulty": 2,
-      "options": [
-        "锐角",
-        "直角",
-        "钝角",
-        "平角"
-      ],
-      "correct_index": 1,
-      "explanation": "3时整夹角90度是直角。",
-      "tags": [
-        "角"
-      ]
-    },
-    {
-      "id": 4079,
-      "question": "平均数能反映一组数据的什么水平？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "最大值",
-        "最小值",
-        "整体平均",
-        "某个极端值"
-      ],
-      "correct_index": 2,
-      "explanation": "平均数反映整体平均水平。",
-      "tags": [
-        "平均数"
-      ]
-    },
-    {
-      "id": 4080,
-      "question": "求平均数的方法是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "最大数减最小数",
-        "把数相加",
-        "随便取一个",
-        "总数÷份数"
-      ],
-      "correct_index": 3,
-      "explanation": "平均数=总数÷份数。",
-      "tags": [
-        "平均数"
-      ]
-    },
-    {
-      "id": 4081,
-      "question": "条形统计图的特点是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "清楚看出数量多少",
-        "反映变化趋势",
-        "只看比例",
-        "不用数据"
-      ],
-      "correct_index": 0,
-      "explanation": "条形图便于比较数量。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 4082,
-      "question": "四个数2、4、6、8的平均数是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "4",
-        "5",
-        "6",
-        "20"
-      ],
-      "correct_index": 1,
-      "explanation": "(2+4+6+8)÷4=5。",
-      "tags": [
-        "平均数"
-      ]
-    },
-    {
-      "id": 4083,
-      "question": "袋中5红3蓝，摸到哪种球可能性大？",
-      "type": "统计概率",
-      "difficulty": 1,
-      "options": [
-        "蓝球",
-        "一样",
-        "红球",
-        "都摸不到"
-      ],
-      "correct_index": 2,
-      "explanation": "红球多可能性大。",
-      "tags": [
-        "可能性"
-      ]
-    },
-    {
-      "id": 4084,
-      "question": "要表示一周气温变化情况，用什么统计图？",
-      "type": "统计概率",
-      "difficulty": 3,
-      "options": [
-        "条形图",
-        "统计表",
-        "不用图",
-        "折线统计图"
-      ],
-      "correct_index": 3,
-      "explanation": "折线图反映变化趋势。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 4085,
-      "question": "抛硬币正面朝上的可能性是？",
-      "type": "统计概率",
-      "difficulty": 2,
-      "options": [
-        "一半",
-        "一定",
-        "不可能",
-        "不确定"
-      ],
-      "correct_index": 0,
-      "explanation": "正反各占一半。",
-      "tags": [
-        "概率"
-      ]
-    },
-    {
-      "id": 4086,
-      "question": "一组数据中出现次数最多的数叫？",
-      "type": "统计概率",
-      "difficulty": 3,
-      "options": [
-        "平均数",
-        "众数",
-        "中位数",
-        "最大数"
-      ],
-      "correct_index": 1,
-      "explanation": "出现最多的数是众数。",
-      "tags": [
-        "统计"
-      ]
-    },
-    {
-      "id": 4087,
-      "question": "学校买了12套校服，每套120元，一共花了多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "132元",
-        "1320元",
-        "1440元",
-        "1540元"
-      ],
-      "correct_index": 2,
-      "explanation": "12×120=1440（元）。",
-      "tags": [
-        "乘法",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4088,
-      "question": "一本故事书有320页，小明每天看40页，几天能看完？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "7天",
-        "9天",
-        "6天",
-        "8天"
-      ],
-      "correct_index": 3,
-      "explanation": "320÷40=8（天）。",
-      "tags": [
-        "除法",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4089,
-      "question": "一块长方形菜地长250米宽80米，它的面积是多少平方米？合多少公顷？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "20000平方米=2公顷",
-        "2000平方米=20公顷",
-        "200000平方米=200公顷",
-        "330平方米"
-      ],
-      "correct_index": 0,
-      "explanation": "250×80=20000平方米=2公顷。",
-      "tags": [
-        "面积",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4090,
-      "question": "商店运来苹果25箱，每箱15千克，卖出200千克后，还剩多少千克？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "375千克",
-        "175千克",
-        "50千克",
-        "300千克"
-      ],
-      "correct_index": 1,
-      "explanation": "共25×15=375千克，375-200=175千克。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4091,
-      "question": "小明家到学校有1200米，他每分钟走60米，需要走几分钟？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "10分钟",
-        "30分钟",
-        "20分钟",
-        "15分钟"
-      ],
-      "correct_index": 2,
-      "explanation": "1200÷60=20（分钟）。",
-      "tags": [
-        "行程",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4092,
-      "question": "一辆汽车3小时行195千米，照这样计算，8小时行多少千米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "65千米",
-        "195千米",
-        "600千米",
-        "520千米"
-      ],
-      "correct_index": 3,
-      "explanation": "每小时195÷3=65千米，8小时520千米。",
-      "tags": [
-        "行程",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4093,
-      "question": "学校买来45套桌椅，桌子每张85元，椅子每把35元，一共花了多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "5400元",
-        "120元",
-        "4500元",
-        "6000元"
-      ],
-      "correct_index": 0,
-      "explanation": "一套85+35=120元，45×120=5400元。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4094,
-      "question": "一块正方形果园边长300米，它的面积是多少公顷？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "900公顷",
-        "9公顷",
-        "90000公顷",
-        "300公顷"
-      ],
-      "correct_index": 1,
-      "explanation": "300×300=90000平方米=9公顷。",
-      "tags": [
-        "面积",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4095,
-      "question": "四年级有4个班，每班45人，每人发3本练习本，一共需要多少本？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "180本",
-        "135本",
-        "540本",
-        "480本"
-      ],
-      "correct_index": 2,
-      "explanation": "共4×45=180人，180×3=540本。",
-      "tags": [
-        "连乘",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4096,
-      "question": "小明看一本280页的书，前3天每天看40页，剩下的4天看完，平均每天看多少页？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "70页",
-        "30页",
-        "50页",
-        "40页"
-      ],
-      "correct_index": 3,
-      "explanation": "已看3×40=120页，剩160页，160÷4=40页。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4097,
-      "question": "商店上午卖出梨120千克，下午卖出的是上午的2倍，一天共卖出多少千克？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "360千克",
-        "240千克",
-        "180千克",
-        "480千克"
-      ],
-      "correct_index": 0,
-      "explanation": "下午120×2=240，共360千克。",
-      "tags": [
-        "倍数",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4098,
-      "question": "一块长方形操场长150米宽50米，绕它跑2圈是多少米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "400米",
-        "800米",
-        "200米",
-        "600米"
-      ],
-      "correct_index": 1,
-      "explanation": "一圈(150+50)×2=400米，2圈800米。",
-      "tags": [
-        "周长",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4099,
-      "question": "学校组织植树，四年级去了120人，五年级去的是四年级的2倍，两个年级一共去了多少人？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "240人",
-        "180人",
-        "360人",
-        "480人"
-      ],
-      "correct_index": 2,
-      "explanation": "五年级120×2=240，共360人。",
-      "tags": [
-        "倍数",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4100,
-      "question": "一桶食用油5升，食堂买了12桶，一共多少升？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "17升",
-        "7升",
-        "50升",
-        "60升"
-      ],
-      "correct_index": 3,
-      "explanation": "5×12=60（升）。",
-      "tags": [
-        "乘法",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4101,
-      "question": "小明有240元，买书包用去85元，剩下的钱买15元一支的钢笔，能买几支？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "10支",
-        "11支",
-        "9支",
-        "15支"
-      ],
-      "correct_index": 0,
-      "explanation": "剩240-85=155元，155÷15=10支余5元。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4102,
-      "question": "一辆货车每次运货8吨，运120吨货物需要几次？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "14次",
-        "15次",
-        "16次",
-        "12次"
-      ],
-      "correct_index": 1,
-      "explanation": "120÷8=15（次）。",
-      "tags": [
-        "除法",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4103,
-      "question": "一块长方形地长400米宽250米，它的面积是多少平方千米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "1平方千米",
-        "10平方千米",
-        "0.1平方千米",
-        "0.01平方千米"
-      ],
-      "correct_index": 2,
-      "explanation": "400×250=100000平方米=0.1平方千米。",
-      "tags": [
-        "面积",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4104,
-      "question": "四年级同学做广播操，每行站30人，站了12行，如果每行站40人，要站几行？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "10行",
-        "8行",
-        "15行",
-        "9行"
-      ],
-      "correct_index": 3,
-      "explanation": "共30×12=360人，360÷40=9行。",
-      "tags": [
-        "归总",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4105,
-      "question": "商店运来8箱饮料，每箱24瓶，每瓶卖3元，这些饮料一共可以卖多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "576元",
-        "192元",
-        "96元",
-        "600元"
-      ],
-      "correct_index": 0,
-      "explanation": "共8×24=192瓶，192×3=576元。",
-      "tags": [
-        "连乘",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4106,
-      "question": "小明语文92分数学98分英语95分，他三科的平均分是多少？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "93分",
-        "95分",
-        "96分",
-        "285分"
-      ],
-      "correct_index": 1,
-      "explanation": "(92+98+95)÷3=95分。",
-      "tags": [
-        "平均数",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4107,
-      "question": "一列火车2小时行240千米，从甲城到乙城需要5小时，两城相距多少千米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "120千米",
-        "480千米",
-        "600千米",
-        "700千米"
-      ],
-      "correct_index": 2,
-      "explanation": "每小时120千米，5小时600千米。",
-      "tags": [
-        "行程",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4108,
-      "question": "学校买了3个足球花了180元，买一个篮球花了65元，一个足球比一个篮球便宜多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "115元",
-        "60元",
-        "55元",
-        "5元"
-      ],
-      "correct_index": 3,
-      "explanation": "每个足球180÷3=60元，65-60=5元。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4109,
-      "question": "一块梯形菜地，上底8米下底12米高6米，它的面积是多少平方米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "60平方米",
-        "120平方米",
-        "36平方米",
-        "20平方米"
-      ],
-      "correct_index": 0,
-      "explanation": "(8+12)×6÷2=60平方米。",
-      "tags": [
-        "梯形面积",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4110,
-      "question": "某工厂计划每天生产零件120个，25天完成，实际提前5天完成，实际每天生产多少个？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "100个",
-        "150个",
-        "130个",
-        "125个"
-      ],
-      "correct_index": 1,
-      "explanation": "共120×25=3000个，实际20天，每天150个。",
-      "tags": [
-        "归总",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4111,
-      "question": "小明家前4个月电费分别是120元130元110元120元，平均每月电费多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "110元",
-        "130元",
-        "120元",
-        "480元"
-      ],
-      "correct_index": 2,
-      "explanation": "(120+130+110+120)÷4=120元。",
-      "tags": [
-        "平均数",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4112,
-      "question": "一块长方形广告牌长8米宽3米，给它四周镶铝合金条，需要多少米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "24米",
-        "11米",
-        "18米",
-        "22米"
-      ],
-      "correct_index": 3,
-      "explanation": "(8+3)×2=22米。",
-      "tags": [
-        "周长",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4113,
-      "question": "商店运来苹果和梨各15箱，苹果每箱20千克，梨每箱18千克，一共运来多少千克？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "570千克",
-        "300千克",
-        "270千克",
-        "500千克"
-      ],
-      "correct_index": 0,
-      "explanation": "苹果15×20=300，梨15×18=270，共570千克。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4114,
-      "question": "小明读一本名著，每天读25页，读了12天后还剩80页，这本书一共多少页？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "300页",
-        "380页",
-        "280页",
-        "400页"
-      ],
-      "correct_index": 1,
-      "explanation": "已读25×12=300页，共380页。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4115,
-      "question": "学校买了42套科普读物，每套12本，每本5元，一共花了多少元？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "504元",
-        "210元",
-        "2520元",
-        "2400元"
-      ],
-      "correct_index": 2,
-      "explanation": "共42×12=504本，504×5=2520元。",
-      "tags": [
-        "连乘",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4116,
-      "question": "一块长方形稻田长500米宽200米，每公顷收稻谷8吨，这块地一共收稻谷多少吨？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "40吨",
-        "800吨",
-        "8吨",
-        "80吨"
-      ],
-      "correct_index": 3,
-      "explanation": "面积500×200=100000平方米=10公顷，10×8=80吨。",
-      "tags": [
-        "面积应用",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4117,
-      "question": "小明从家骑车到学校，每分钟行240米，12分钟到达，他家离学校多少米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "2880米",
-        "228米",
-        "2400米",
-        "3000米"
-      ],
-      "correct_index": 0,
-      "explanation": "240×12=2880米。",
-      "tags": [
-        "行程",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4118,
-      "question": "四年级有学生150人，其中男生80人，女生平均分成5组，每组多少人？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "30人",
-        "14人",
-        "16人",
-        "20人"
-      ],
-      "correct_index": 1,
-      "explanation": "女生150-80=70人，70÷5=14人。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4119,
-      "question": "商店运来一批大米，卖出120袋后还剩80袋，每袋大米重25千克，这批大米共多少千克？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "3000千克",
-        "2000千克",
-        "5000千克",
-        "4000千克"
-      ],
-      "correct_index": 2,
-      "explanation": "共120+80=200袋，200×25=5000千克。",
-      "tags": [
-        "两步",
-        "四年级"
-      ]
-    },
-    {
-      "id": 4120,
-      "question": "一辆汽车从甲地开往乙地，上午行3小时每小时60千米，下午行2小时共行100千米，这天一共行了多少千米？",
-      "type": "应用题",
-      "difficulty": 2,
-      "options": [
-        "180千米",
-        "200千米",
-        "380千米",
-        "280千米"
-      ],
-      "correct_index": 3,
-      "explanation": "上午3×60=180，下午100，共280千米。",
-      "tags": [
-        "行程",
-        "四年级"
-      ]
-    }
-  ]
+ "bank_id": "g4_math",
+ "bank_name": "小学4年级数学题库",
+ "grade": 4,
+ "subject": "math",
+ "subject_name": "数学",
+ "version": 1,
+ "updated_at": "2026-12-05",
+ "total": 120,
+ "questions": [
+  {
+   "id": 400001,
+   "question": "300500 读作",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "三十万零五百",
+    "三十万零五十",
+    "七百万零二",
+    "五万零六十"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 三十万零五百。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400002,
+   "question": "7020000 读作",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "三十万零五十",
+    "七百零二万",
+    "七百万零二",
+    "五万零六十"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 七百零二万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400003,
+   "question": "500060 读作",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "三十万零五十",
+    "五十万零六十",
+    "七百万零二",
+    "五万零六十"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 五十万零六十。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400004,
+   "question": "把 450000 改写成用“万”作单位的数是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "450 万",
+    "450000 万",
+    "46 万",
+    "45 万"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 45 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400005,
+   "question": "把 1200000 改写成用“万”作单位的数是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "120 万",
+    "1200 万",
+    "1200000 万",
+    "121 万"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 120 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400006,
+   "question": "把 680000 改写成用“万”作单位的数是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "680 万",
+    "680000 万",
+    "68 万",
+    "69 万"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 68 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400007,
+   "question": "384000 省略“万”后面的尾数约是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "38.4 万",
+    "38 万",
+    "39 万",
+    "37 万"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 38 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400008,
+   "question": "296000 省略“万”后面的尾数约是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "29.6 万",
+    "30 万",
+    "31 万",
+    "29 万"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 30 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400009,
+   "question": "508000 省略“万”后面的尾数约是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "50.8 万",
+    "52 万",
+    "51 万",
+    "50 万"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 51 万。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400010,
+   "question": "计算 123 × 45 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "55350",
+    "5535",
+    "553.5",
+    "168"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 5535。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400011,
+   "question": "计算 208 × 36 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "74880",
+    "7488",
+    "748.8",
+    "244"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 7488。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400012,
+   "question": "计算 315 × 24 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7560",
+    "75600",
+    "756.0",
+    "339"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 7560。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400013,
+   "question": "计算 406 × 25 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "10250",
+    "10140",
+    "10150",
+    "20300"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 10150。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400014,
+   "question": "计算 150 × 48 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7300",
+    "7190",
+    "14400",
+    "7200"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 7200。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400015,
+   "question": "计算 275 × 32 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "8900",
+    "8790",
+    "17600",
+    "8800"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 8800。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400016,
+   "question": "每箱牛奶 148 元，买 12 箱应付",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "177.6 元",
+    "160 元",
+    "3552 元",
+    "1776 元"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 1776 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400017,
+   "question": "每箱牛奶 205 元，买 16 箱应付",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "3280 元",
+    "328.0 元",
+    "221 元",
+    "6560 元"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 3280 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400018,
+   "question": "每箱牛奶 132 元，买 25 箱应付",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "330.0 元",
+    "3300 元",
+    "157 元",
+    "6600 元"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 3300 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400019,
+   "question": "计算 720 ÷ 24 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "17280",
+    "30",
+    "300",
+    "0.0333"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 30。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400020,
+   "question": "计算 840 ÷ 35 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "29400",
+    "240",
+    "24",
+    "0.0417"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 24。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400021,
+   "question": "计算 960 ÷ 48 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "20",
+    "46080",
+    "200",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 20。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400022,
+   "question": "672 ÷ 32 的商是几位数",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "3 位数",
+    "2 位数",
+    "四位数",
+    "两位数"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 2 位数。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400023,
+   "question": "1584 ÷ 24 的商是几位数",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "3 位数",
+    "四位数",
+    "两位数",
+    "2 位数"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 2 位数。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400024,
+   "question": "228 ÷ 19 的商是几位数",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "3 位数",
+    "四位数",
+    "2 位数",
+    "两位数"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 2 位数。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400025,
+   "question": "学校买来 576 本图书，平均分给 24 个班，每班分得",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "240 本",
+    "552 本",
+    "13824 本",
+    "24 本"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 24 本。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400026,
+   "question": "学校买来 825 本图书，平均分给 25 个班，每班分得",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "330 本",
+    "800 本",
+    "20625 本",
+    "33 本"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 33 本。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400027,
+   "question": "学校买来 918 本图书，平均分给 27 个班，每班分得",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "34 本",
+    "340 本",
+    "891 本",
+    "24786 本"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 34 本。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400028,
+   "question": "一个角是 35°，它是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "直角",
+    "钝角",
+    "平角",
+    "锐角"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 锐角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400029,
+   "question": "一个角是 120°，它是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "锐角",
+    "钝角",
+    "直角",
+    "平角"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 钝角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400030,
+   "question": "一个角是 90°，它是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "直角",
+    "锐角",
+    "钝角",
+    "平角"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 直角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400031,
+   "question": "平角的度数是 180°，它等于几个直角",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "1 个",
+    "3 个",
+    "2 个",
+    "4 个"
+   ],
+   "correct_index": 2,
+   "explanation": "180÷90=2，平角等于 2 个直角。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400032,
+   "question": "一个角是 35°，它的余角是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "145°",
+    "55°",
+    "65°",
+    "35°"
+   ],
+   "correct_index": 1,
+   "explanation": "两角互余和为 90°，90-35=55°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400033,
+   "question": "钟面上 4 时整，时针与分针夹角的度数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "60°",
+    "120°",
+    "90°",
+    "150°"
+   ],
+   "correct_index": 1,
+   "explanation": "4 时整相隔 4 大格，每格 30°，共 120°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400034,
+   "question": "平行四边形底 6 厘米、高 4 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "24 平方厘米",
+    "12 平方厘米",
+    "20 平方厘米",
+    "10 平方厘米"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 24 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400035,
+   "question": "平行四边形底 9 厘米、高 5 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "22.5 平方厘米",
+    "28 平方厘米",
+    "14 平方厘米",
+    "45 平方厘米"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 45 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400036,
+   "question": "平行四边形底 12 厘米、高 3 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "18 平方厘米",
+    "30 平方厘米",
+    "36 平方厘米",
+    "15 平方厘米"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 36 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400037,
+   "question": "只有一组对边平行的四边形叫做",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "平行四边形",
+    "长方形",
+    "梯形",
+    "正方形"
+   ],
+   "correct_index": 2,
+   "explanation": "只有一组对边平行的四边形是梯形。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400038,
+   "question": "从平行四边形一条边上的一点向对边作垂线，这点到垂足间的线段叫做",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "底",
+    "对角线",
+    "中线",
+    "高"
+   ],
+   "correct_index": 3,
+   "explanation": "平行四边形的高是从一条边上一点到对边的垂线段。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400039,
+   "question": "一个平行四边形相邻两条边的长度分别是 6 厘米和 4 厘米，它的周长是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "10 厘米",
+    "24 厘米",
+    "20 厘米",
+    "12 厘米"
+   ],
+   "correct_index": 2,
+   "explanation": "平行四边形对边相等，周长=(6+4)×2=20 厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400040,
+   "question": "0.25 的计数单位是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "0.1",
+    "1",
+    "0.01",
+    "0.001"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 0.01。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400041,
+   "question": "0.7 的计数单位是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "1",
+    "0.001",
+    "0.1",
+    "0.2"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 0.1。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400042,
+   "question": "0.108 的计数单位是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "0.001",
+    "0.1",
+    "1",
+    "0.101"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 0.001。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400043,
+   "question": "把 0.50 化简后是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "0.5",
+    "0.05",
+    "5",
+    "0.500"
+   ],
+   "correct_index": 0,
+   "explanation": "小数末尾的 0 可以去掉，大小不变，0.50=0.5。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400044,
+   "question": "把 3.6 的小数点向右移动一位，这个数",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "缩小到原来的 1/10",
+    "扩大到原来的 10 倍",
+    "扩大到原来的 100 倍",
+    "大小不变"
+   ],
+   "correct_index": 1,
+   "explanation": "小数点右移一位，数扩大到原来的 10 倍。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400045,
+   "question": "大于 0.4 且小于 0.5 的小数有",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "1 个",
+    "无数个",
+    "9 个",
+    "0 个"
+   ],
+   "correct_index": 1,
+   "explanation": "0.4 与 0.5 之间可以有一位、两位、三位小数，个数无限。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400046,
+   "question": "计算 2.5 + 3.7 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "6.2",
+    "7.2",
+    "1.2",
+    "6.1"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 6.2。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400047,
+   "question": "计算 4.6 + 1.8 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "7.4",
+    "2.8",
+    "6.3",
+    "6.4"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 6.4。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400048,
+   "question": "计算 7.2 + 2.9 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "11.1",
+    "10.1",
+    "4.3",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 10.1。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400049,
+   "question": "计算 8.3 - 2.6 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "10.9",
+    "-5.7",
+    "5.8",
+    "5.7"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 5.7。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400050,
+   "question": "计算 6.4 - 3.8 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "2.6",
+    "10.2",
+    "-2.6",
+    "2.7"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 2.6。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400051,
+   "question": "计算 9.1 - 4.5 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "13.6",
+    "4.6",
+    "-4.6",
+    "4.7"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 4.6。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400052,
+   "question": "一支钢笔 12.5 元，一本笔记本 6.8 元，买这两样一共要",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "19.3 元",
+    "5.7 元",
+    "20.3 元",
+    "85 元"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 19.3 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400053,
+   "question": "一支钢笔 9.6 元，一本笔记本 7.4 元，买这两样一共要",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "2.2 元",
+    "17 元",
+    "18 元",
+    "71.04 元"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 17 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400054,
+   "question": "一支钢笔 15.2 元，一本笔记本 8.9 元，买这两样一共要",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "6.3 元",
+    "25.1 元",
+    "135.28 元",
+    "24.1 元"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 24.1 元。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400055,
+   "question": "计算 25 × 7 × 4 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "36",
+    "700",
+    "7000",
+    "203"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 700。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400056,
+   "question": "计算 25 × 9 × 4 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "38",
+    "9000",
+    "900",
+    "261"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 900。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400057,
+   "question": "计算 25 × 13 × 4 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "42",
+    "1300",
+    "13000",
+    "377"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 1300。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400058,
+   "question": "计算 45 × 99 + 45 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "4455",
+    "4545",
+    "4500",
+    "4456"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 4500。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400059,
+   "question": "计算 36 × 99 + 36 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "3600",
+    "3564",
+    "3636",
+    "3565"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 3600。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400060,
+   "question": "计算 58 × 99 + 58 的结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "5742",
+    "5800",
+    "5858",
+    "5743"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 5800。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400061,
+   "question": "计算 (125 + 25) × 8 的结果是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "1000",
+    "150",
+    "1200",
+    "1250"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 1200。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400062,
+   "question": "条形统计图中一格代表 5 人，4 格表示",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "9 人",
+    "200 人",
+    "20 人",
+    "2.0 人"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 20 人。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400063,
+   "question": "条形统计图中一格代表 8 人，3 格表示",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "11 人",
+    "240 人",
+    "2.4 人",
+    "24 人"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 24 人。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400064,
+   "question": "条形统计图中一格代表 6 人，5 格表示",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "11 人",
+    "300 人",
+    "3.0 人",
+    "30 人"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 30 人。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400065,
+   "question": "要比较四个小组的植树棵数，最适合用",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "条形统计图",
+    "折线统计图",
+    "扇形统计图",
+    "统计表"
+   ],
+   "correct_index": 0,
+   "explanation": "条形统计图便于比较不同数量的多少。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400066,
+   "question": "某条形统计图中，四项数量分别是 12、18、15、25，这四项的平均数是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "18",
+    "70",
+    "17.5",
+    "20"
+   ],
+   "correct_index": 2,
+   "explanation": "总数 12+18+15+25=70，平均 70÷4=17.5。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400067,
+   "question": "条形统计图中，一格代表 10 人，某条形占 3 格，表示",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "20 人",
+    "4 人",
+    "9 人",
+    "45 人"
+   ],
+   "correct_index": 0,
+   "explanation": "4×5=20 人。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400068,
+   "question": "1 公顷等于多少平方米",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "100",
+    "1000",
+    "10000",
+    "100000"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 10000。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400069,
+   "question": "3 平方千米等于多少公顷",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "30",
+    "300",
+    "3000",
+    "3"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 300。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400070,
+   "question": "5 平方千米等于多少公顷",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "500",
+    "50",
+    "5000",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 500。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400071,
+   "question": "8 平方千米等于多少公顷",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "80",
+    "8000",
+    "8",
+    "800"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 800。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400072,
+   "question": "一个长方形广场长 200 米、宽 150 米，面积是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "3 公顷",
+    "30000 公顷",
+    "30 公顷",
+    "350 公顷"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 3 公顷。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400073,
+   "question": "一个长方形广场长 400 米、宽 250 米，面积是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "100000 公顷",
+    "100 公顷",
+    "10 公顷",
+    "650 公顷"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 10 公顷。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400074,
+   "question": "一个长方形广场长 600 米、宽 150 米，面积是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "9 公顷",
+    "90000 公顷",
+    "90 公顷",
+    "750 公顷"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 9 公顷。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400075,
+   "question": "一个数的最高位是十万位，这个数是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "六位数",
+    "五位数",
+    "七位数",
+    "十万位数"
+   ],
+   "correct_index": 0,
+   "explanation": "最高位是十万位，说明共有 6 位。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400076,
+   "question": "与 100000 相邻的两个数是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "99998 和 100002",
+    "100001 和 100002",
+    "99999 和 100000",
+    "99999 和 100001"
+   ],
+   "correct_index": 3,
+   "explanation": "100000 前一个数是 99999，后一个数是 100001。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400077,
+   "question": "125 × 80 的积的末尾有",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "4 个 0",
+    "3 个 0",
+    "2 个 0",
+    "1 个 0"
+   ],
+   "correct_index": 0,
+   "explanation": "125×80=10000，末尾 4 个 0。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400078,
+   "question": "一个因数扩大到原来的 10 倍，另一个因数缩小到原来的 1/10，积",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "扩大到原来的 10 倍",
+    "缩小到原来的 1/10",
+    "扩大到原来的 100 倍",
+    "不变"
+   ],
+   "correct_index": 3,
+   "explanation": "一个 ×10、一个 ÷10，积不变。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400079,
+   "question": "在有余数的除法中，余数一定",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "比除数大",
+    "等于除数",
+    "比除数小",
+    "等于 0"
+   ],
+   "correct_index": 2,
+   "explanation": "余数必须小于除数，否则还能再除。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400080,
+   "question": "被除数和除数同时扩大到原来的 10 倍，商",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "扩大到原来的 10 倍",
+    "缩小到原来的 1/10",
+    "无法确定",
+    "不变"
+   ],
+   "correct_index": 3,
+   "explanation": "被除数与除数同时扩大相同倍数，商不变。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400081,
+   "question": "用量角器量角时，量角器的中心要与角的",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "顶点重合",
+    "一条边重合",
+    "另一条边重合",
+    "中点重合"
+   ],
+   "correct_index": 0,
+   "explanation": "量角器中心对准角的顶点，0 刻度线与一条边重合。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400082,
+   "question": "一个角的两条边分别与量角器的 0° 和 120° 刻度线重合，这个角是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "60°",
+    "120°",
+    "240°",
+    "30°"
+   ],
+   "correct_index": 1,
+   "explanation": "读数取两条边对应刻度之差，即 120°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400083,
+   "question": "平行四边形容易变形，这一特性在生活中的应用是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "自行车三角架",
+    "房屋的人字形梁",
+    "电线杆支架",
+    "伸缩门"
+   ],
+   "correct_index": 3,
+   "explanation": "伸缩门利用平行四边形易变形的特性。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400084,
+   "question": "一个梯形上底 4 厘米、下底 7 厘米、高 5 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "55 平方厘米",
+    "27.5 平方厘米",
+    "35 平方厘米",
+    "16 平方厘米"
+   ],
+   "correct_index": 1,
+   "explanation": "S=(4+7)×5÷2=27.5 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400085,
+   "question": "小数点左边第一位是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "个位",
+    "十分位",
+    "十位",
+    "百分位"
+   ],
+   "correct_index": 0,
+   "explanation": "小数点左边第一位是个位，右边第一位是十分位。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400086,
+   "question": "下面各数中，与 0.6 相等的是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "0.06",
+    "6.0",
+    "0.6000",
+    "0.60"
+   ],
+   "correct_index": 3,
+   "explanation": "0.60 与 0.6 大小相等；0.06、6.0 不同，0.6000 虽相等但形式不同，选 0.60。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400087,
+   "question": "计算小数加减法时，要把",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "小数点对齐",
+    "末位对齐",
+    "首位对齐",
+    "数位随意对齐"
+   ],
+   "correct_index": 0,
+   "explanation": "小数点对齐就是相同数位对齐。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400088,
+   "question": "8.6 减去 2.75，差是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "6.15",
+    "5.95",
+    "5.85 米",
+    "5.85"
+   ],
+   "correct_index": 3,
+   "explanation": "8.60-2.75=5.85。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400089,
+   "question": "乘法分配律用字母表示是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "(a+b)+c=a+(b+c)",
+    "a×b=b×a",
+    "(a×b)×c=a×(b×c)",
+    "(a+b)×c=a×c+b×c"
+   ],
+   "correct_index": 3,
+   "explanation": "乘法分配律：两个数的和乘一个数，等于分别相乘再相加。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400090,
+   "question": "计算 48 × 25 的简便方法是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "48×20+5",
+    "48×100÷4",
+    "50×25-2×25",
+    "48×5×5"
+   ],
+   "correct_index": 1,
+   "explanation": "48×25=48×(100÷4)=48×100÷4=1200，也可用 50×25-2×25。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400091,
+   "question": "条形统计图的纵轴一般表示",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "数量",
+    "类别",
+    "时间",
+    "百分比"
+   ],
+   "correct_index": 0,
+   "explanation": "纵轴表示数量大小，横轴表示类别。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400092,
+   "question": "某商店四天卖出电视机分别是 8、12、10、14 台，平均每天卖出",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "10 台",
+    "44 台",
+    "11 台",
+    "12 台"
+   ],
+   "correct_index": 2,
+   "explanation": "总数 44 台，44÷4=11 台。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400093,
+   "question": "测量土地的面积，常用的单位是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "公顷和平方千米",
+    "平方米和平方分米",
+    "平方厘米",
+    "米和千米"
+   ],
+   "correct_index": 0,
+   "explanation": "大面积土地常用公顷、平方千米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400094,
+   "question": "1 平方千米 = 1000000 平方米，也等于",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "10 公顷",
+    "1000 公顷",
+    "100 公顷",
+    "10000 公顷"
+   ],
+   "correct_index": 2,
+   "explanation": "1 平方千米=1000000 平方米，1 公顷=10000 平方米，故为 100 公顷。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400095,
+   "question": "一个角是 48°，它的余角是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "132°",
+    "138°",
+    "48°",
+    "42°"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 42°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400096,
+   "question": "一个角是 62°，它的余角是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "118°",
+    "152°",
+    "62°",
+    "28°"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 28°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400097,
+   "question": "钟面上 5 时整，时针与分针夹角是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "210°",
+    "150°",
+    "300°",
+    "151°"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 150°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400098,
+   "question": "钟面上 8 时整，时针与分针夹角是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "240°",
+    "120°",
+    "121°",
+    "119°"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 120°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400099,
+   "question": "钟面上 2 时整，时针与分针夹角是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "300°",
+    "120°",
+    "60°",
+    "61°"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 60°。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "角的度量",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400100,
+   "question": "平行四边形相邻两边分别是 6 厘米和 4 厘米，周长是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "10 厘米",
+    "24 厘米",
+    "40 厘米",
+    "20 厘米"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 20 厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400101,
+   "question": "平行四边形相邻两边分别是 8 厘米和 5 厘米，周长是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "13 厘米",
+    "40 厘米",
+    "26 厘米",
+    "52 厘米"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 26 厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400102,
+   "question": "平行四边形相邻两边分别是 9 厘米和 7 厘米，周长是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "32 厘米",
+    "16 厘米",
+    "63 厘米",
+    "64 厘米"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 32 厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400103,
+   "question": "一个梯形，上底与下底的和是 10 厘米、高是 6 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "60 平方厘米",
+    "16 平方厘米",
+    "30 平方厘米",
+    "15 平方厘米"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 30 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400104,
+   "question": "一个梯形，上底与下底的和是 14 厘米、高是 5 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "35 平方厘米",
+    "70 平方厘米",
+    "19 平方厘米",
+    "17.5 平方厘米"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 35 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400105,
+   "question": "一个梯形，上底与下底的和是 18 厘米、高是 4 厘米，面积是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "72 平方厘米",
+    "22 平方厘米",
+    "18 平方厘米",
+    "36 平方厘米"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 36 平方厘米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "平行四边形与梯形",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400106,
+   "question": "把 0.35 的小数点向右移动两位，结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "3.5",
+    "35",
+    "0.0035",
+    "100.35"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 35。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400107,
+   "question": "把 1.2 的小数点向右移动两位，结果是",
+   "type": "math_calculation",
+   "difficulty": 1,
+   "options": [
+    "12",
+    "0.012",
+    "120",
+    "101.2"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 120。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400108,
+   "question": "把 0.4 的小数点向右移动两位，结果是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "4",
+    "40",
+    "0.004",
+    "100.4"
+   ],
+   "correct_index": 1,
+   "explanation": "按运算法则计算，答案 40。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400109,
+   "question": "在 0.9、0.89、0.909 这三个数中，最大的是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "0.9",
+    "0.89",
+    "0.909",
+    "1.8900000000000001"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 0.909。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400110,
+   "question": "在 1.25、1.3、1.205 这三个数中，最大的是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "1.25",
+    "1.205",
+    "2.205",
+    "1.3"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 1.3。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400111,
+   "question": "在 0.7、0.68、0.704 这三个数中，最大的是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "0.7",
+    "0.68",
+    "0.704",
+    "1.6800000000000002"
+   ],
+   "correct_index": 2,
+   "explanation": "按运算法则计算，答案 0.704。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数的意义与性质",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400112,
+   "question": "三次测量分别是 12、15、18，平均数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "15",
+    "22.5",
+    "45",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "按运算法则计算，答案 15。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400113,
+   "question": "三次测量分别是 20、24、28，平均数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "36",
+    "72",
+    "25",
+    "24"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 24。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400114,
+   "question": "三次测量分别是 9、15、21，平均数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "22.5",
+    "45",
+    "16",
+    "15"
+   ],
+   "correct_index": 3,
+   "explanation": "按运算法则计算，答案 15。",
+   "tags": [
+    "小学",
+    "统计与概率",
+    "条形统计图",
+    "直接选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400115,
+   "question": "一个数由 5 个百万、3 个万和 6 个百组成，这个数是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "5300600",
+    "5030600",
+    "503060",
+    "5030060"
+   ],
+   "correct_index": 1,
+   "explanation": "按数位写：百万位 5、万位 3、百位 6，其余为 0，即 5030600。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "大数的认识",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400116,
+   "question": "三位数乘两位数，积可能是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "三位数或四位数",
+    "五位数或六位数",
+    "四位数或五位数",
+    "一定是四位数"
+   ],
+   "correct_index": 2,
+   "explanation": "最小 100×10=1000（四位数），最大 999×99=98901（五位数）。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "三位数乘两位数",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400117,
+   "question": "被除数是 800，除数是 25，商是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "32",
+    "320",
+    "3.2",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "800÷25=32。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "除数是两位数的除法",
+    "情境选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400118,
+   "question": "比 5.6 多 0.8 的数是",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "4.8",
+    "6.4",
+    "5.68",
+    "64"
+   ],
+   "correct_index": 1,
+   "explanation": "5.6+0.8=6.4。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "小数加减法",
+    "理解选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400119,
+   "question": "计算 25 × 32 × 125 最简便的方法是",
+   "type": "math_calculation",
+   "difficulty": 3,
+   "options": [
+    "25×32×125",
+    "25×(32+125)",
+    "25×4×(8×125)",
+    "25×30+25×2×125"
+   ],
+   "correct_index": 2,
+   "explanation": "32=4×8，25×4=100，8×125=1000，积为 100×1000=100000。",
+   "tags": [
+    "小学",
+    "数与代数",
+    "运算律",
+    "鉴赏选择",
+    "四年级"
+   ]
+  },
+  {
+   "id": 400120,
+   "question": "5 公顷等于多少平方米",
+   "type": "math_calculation",
+   "difficulty": 2,
+   "options": [
+    "5000",
+    "500",
+    "50000",
+    "500000"
+   ],
+   "correct_index": 2,
+   "explanation": "1 公顷=10000 平方米，5 公顷=50000 平方米。",
+   "tags": [
+    "小学",
+    "图形与几何",
+    "公顷与平方千米",
+    "理解选择",
+    "四年级"
+   ]
+  }
+ ]
 }
